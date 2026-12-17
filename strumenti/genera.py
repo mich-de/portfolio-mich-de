@@ -1082,17 +1082,17 @@ def condividi(n, dove: str = "alto") -> str:
     testo = q(n.titolo)
     u = q(url, safe="")
     reti = [
-        ("WhatsApp", "https://wa.me/?text=" + q(n.titolo + " " + url)),
-        ("Telegram", "https://t.me/share/url?url=" + u + "&text=" + testo),
-        ("X", "https://twitter.com/intent/tweet?text=" + testo + "&url=" + u),
-        ("Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + u),
-        ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + u),
-        ("Email", "mailto:?subject=" + testo + "&body=" + q(n.sommario + "\n\n" + url)),
+        ("WhatsApp", "whatsapp", "https://wa.me/?text=" + q(n.titolo + " " + url)),
+        ("Telegram", "telegram", "https://t.me/share/url?url=" + u + "&text=" + testo),
+        ("X", "x-twitter", "https://twitter.com/intent/tweet?text=" + testo + "&url=" + u),
+        ("Facebook", "facebook-f", "https://www.facebook.com/sharer/sharer.php?u=" + u),
+        ("LinkedIn", "linkedin-in", "https://www.linkedin.com/sharing/share-offsite/?url=" + u),
+        ("Email", "envelope", "mailto:?subject=" + testo + "&body=" + q(n.sommario + "\n\n" + url)),
     ]
     voci = "".join(
-        f'<li><a class="condividi-btn" href="{e(href)}" target="_blank" rel="noopener noreferrer" '
-        f'aria-label="{e(D["condividi"])}: {nome}">{nome}</a></li>'
-        for nome, href in reti)
+        f'<li><a class="condividi-btn condividi-{ico}" href="{e(href)}" target="_blank" rel="noopener noreferrer" '
+        f'aria-label="{e(D["condividi"])}: {nome}">{icona(ico, "ico-condividi")}<span>{nome}</span></a></li>'
+        for nome, ico, href in reti)
     return (f'<nav class="condividi condividi-{dove}" aria-label="{e(D["condividi"])}">'
             f'<span class="condividi-titolo" aria-hidden="true">$ {e(D["condividi"].lower())}:</span>'
             f'<ul>{voci}</ul></nav>')

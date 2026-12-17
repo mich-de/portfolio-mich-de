@@ -2404,3 +2404,11 @@ html {
 .nota .condividi li { padding-left: 0; }
 .nota .condividi li::before { content: none; }
 .nota .condividi a[target]::after { content: none; }
+.nota .condividi-btn { gap: 0.55ch; }
+.ico-condividi { width: 1.05em; height: 1.05em; flex: none; color: var(--rame); }
+.nota .condividi-whatsapp:hover .ico-condividi { color: #25d366; }
+.nota .condividi-telegram:hover .ico-condividi { color: #2aabee; }
+.nota .condividi-x-twitter:hover .ico-condividi { color: var(--perla); }
+.nota .condividi-facebook-f:hover .ico-condividi { color: #1877f2; }
+.nota .condividi-linkedin-in:hover .ico-condividi { color: #0a66c2; }
+.nota .condividi-envelope:hover .ico-condividi { color: var(--salvia); }
