@@ -1,0 +1,59 @@
+titolo: Have gamers won? Switch 2 and PS5 cracked open by AI agents, and the end of hardware monopolies
+data: 2026-11-12
+ora: 23:45
+tipo: cronaca
+tag: videogames, hardware, ai, cybersecurity, hacking
+sommario: From a PS5 hacked through its browser and turned into a Steam Machine to a Switch 2 opened up by an educational app: how AI is speeding up modding and bringing down proprietary barriers.
+---
+
+If anyone had suggested, just a couple of years ago, that the brand-new *Switch 2* would be cracked in record time without soldering a single chip or even opening the shell, or that the heavily locked-down *PlayStation 5* would start running your Steam library natively thanks to a build of Wine, few people would have believed it. Yet the recent overview in SaddyTech's video _"I gamer hanno vinto!"_ ("Gamers have won!") captures a radical, definitive turning point: the latest consoles are surrendering at a speed that shatters every previous record in modding and computer security.
+
+Behind this accelerated collapse there isn't just technological convergence, which has made modern console hardware practically identical to an ordinary PC — erasing the vast, complex architectural gulfs of the past (think of the PS2, or the PS3's intricate Cell architecture). There's an entirely new factor: the systematic use of artificial intelligence agents as true *hacking accelerators*.
+
+---
+
+# 1. PlayStation 5: from a browser jailbreak to a Steam Machine mutation
+
+The wall Sony built around its flagship started crumbling last summer, when activist Louis Rossmann, through his FULU Foundation, put up a bounty (starting at 10,000 dollars and rising to 15,000 with community donations) for the first researcher able to break the PlayStation 5 hypervisor and allow alternative operating systems such as Linux to be installed.
+
+The answer didn't take long. In late September, Nathan Fargo published *Relapse* on GitHub, a working PS5 jailbreak covering every firmware from version 7 to 13.60. The genius (and the frightening simplicity) of this exploit lies in how it gets in:
+- No need to open the console, flash chips or tamper with the hardware.
+- You simply open the PlayStation 5's built-in browser and visit a specially crafted web page.
+- By chaining flaws in the *WebKit* rendering engine (the same one behind Safari) with a _race condition_ bug in the kernel's process handling, the code escalates its privileges.
+- Within seconds the console is unlocked (though the unlock has to be repeated at every reboot).
+
+Within a matter of days, the community pushed the result past every limit with the release of *Playden*, a port that integrates *Steam* into the PS5 operating system. Thanks to a Wine port for PS5, players can literally scan a Steam QR code, sign in to their PC game library and run those games on Sony's console, effectively turning it into a powerful Steam Machine.
+
+Sony's reaction was furious and uncoordinated: a rapid-fire sequence of emergency firmware updates (from 14.10 to 14.20) released days apart, paired with the coercive move of cutting off PlayStation Network access for anyone who refuses to update to the latest software. But for every console still sitting in warehouses or disconnected from the network, the dam has already burst.
+
+---
+
+# 2. Nintendo Switch 2 and the irony of the educational app (cracked with AI)
+
+If things are critical at Sony, Nintendo isn't sailing calmer waters, despite the impregnable-fortress reputation that has always surrounded its hardware division. The brand-new *Switch 2* was in fact cracked on firmware 23.0.1 by a modder known online as Pepsipu.
+
+The entry point is almost unbelievable in its irony: the door was opened through *SmileBASIC 4*, an official app originally designed to teach children the basics of programming in the Basic language.
+The researcher connected the console to a computer over USB and used an artificial intelligence agent, OpenAI's *Codex* (hooked up through automation and scripting interfaces), to bombard the Switch with inputs in a continuous loop. To avoid lockups and handle crashes, the setup was assisted by a smart hardware switch (a Bluetooth-controlled relay) that powered the console off and back on whenever the software froze. The AI agent kept trying and refining its attempts until it found the security flaw and opened the system up. It's a _tethered_ jailbreak: it disappears when the console is switched off and has to be repeated at every power-on.
+
+The app then vanishing from the digital stores in the United States and Europe (it's unclear whether by Nintendo's hand or the developer SmileBoom's) didn't help much: anyone who had already downloaded it holds the key, and in a single day that same Codex modified *Mario Kart World* directly on the console, putting Hatsune Miku on the starting grid.
+
+---
+
+# 3. Artificial intelligence as an artificial accelerator
+
+Why did it take over ten years to build a stable, mature PlayStation 4 emulator, while today a few months are enough to crack, disassemble and emulate the PlayStation 5 and Switch 2 architectures?
+
+The answer rests on three fundamental pillars:
+1. *Hardware standardisation*: today's consoles are no longer cathedrals in the desert with esoteric chips, but miniaturised commercial PCs built on standard architectures (including the growing ARM ecosystems).
+2. *The treasure of accumulated knowledge*: decades of pioneering work by earlier emulator teams (such as RPCS3, ShadPS4 and Ryujinx) provide a ready-made library of functions, reverse engineering and documentation.
+3. *Artificial intelligence as a force multiplier*: where a human team of developers would take months to analyse strings of binary code, write test scripts and check thousands of syscall combinations, a single developer armed with an advanced coding assistant (like Claude Code or similar models) can automate the work of an entire department, cutting analysis times from a year to a few minutes.
+
+---
+
+# 4. Between piracy and the right to own what you buy
+
+Manufacturers understandably cry sacrilege and invoke intellectual property protection, but the community's angry reaction is rooted in a deep economic and contractual unease.
+
+When an entertainment giant unilaterally decides to abolish physical media to force users into a digital-only market, raises console prices at the end of the cycle instead of lowering them, and threatens to switch off access to purchased games if you don't accept a firmware update imposed by fiat, the pact of trust breaks.
+
+Users aren't claiming a right to indiscriminate piracy, but the fundamental right to *freely use the hardware they paid hundreds of euros for*. Running your own Steam library on a PS5 or exploring what a console can do isn't a crime against humanity; it's a symptom of growing intolerance towards digital monopolies and corporate walled gardens. The race towards total openness is now unstoppable: the software houses' emergency patches are nothing but temporary bandages on a dam cracking everywhere, ushering in a future where the boundaries between PC, console and mobile devices are destined to dissolve for good.

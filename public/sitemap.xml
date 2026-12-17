@@ -58,14 +58,20 @@
   <url>
     <loc>https://mdeangelis.me/diario/2026-11-12-gamer-hanno-vinto/</loc>
     <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-gamer-hanno-vinto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-gamer-hanno-vinto/"/>
   </url>
   <url>
     <loc>https://mdeangelis.me/diario/2026-11-12-guida-controcorrente-ia/</loc>
     <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-guida-controcorrente-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-guida-controcorrente-ia/"/>
   </url>
   <url>
     <loc>https://mdeangelis.me/diario/2026-11-12-frigoriferi-ai-senza-freni/</loc>
     <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-frigoriferi-ai-senza-freni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-frigoriferi-ai-senza-freni/"/>
   </url>
   <url>
     <loc>https://mdeangelis.me/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
@@ -245,6 +251,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/"/>
   </url>
   <url>
+    <loc>https://mdeangelis.me/en/diario/2026-11-12-gamer-hanno-vinto/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-gamer-hanno-vinto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-gamer-hanno-vinto/"/>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/2026-11-12-guida-controcorrente-ia/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-guida-controcorrente-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-guida-controcorrente-ia/"/>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/2026-11-12-frigoriferi-ai-senza-freni/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-frigoriferi-ai-senza-freni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-frigoriferi-ai-senza-freni/"/>
+  </url>
+  <url>
     <loc>https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
     <lastmod>2026-11-12</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
@@ -263,13 +287,22 @@
     <loc>https://mdeangelis.me/en/diario/tag/cybersecurity/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.me/en/diario/tag/agents/</loc>
-  </url>
-  <url>
     <loc>https://mdeangelis.me/en/diario/tag/future/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.me/en/diario/tag/agents/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/geopolitics/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/hardware/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.me/en/diario/tag/open-source/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/work/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.me/en/diario/tag/ai-act/</loc>
@@ -302,13 +335,10 @@
     <loc>https://mdeangelis.me/en/diario/tag/gdpr/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.me/en/diario/tag/geopolitics/</loc>
-  </url>
-  <url>
     <loc>https://mdeangelis.me/en/diario/tag/gpt-6/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.me/en/diario/tag/hardware/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/hacking/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.me/en/diario/tag/infrastructure/</loc>
@@ -329,6 +359,9 @@
     <loc>https://mdeangelis.me/en/diario/tag/network/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.me/en/diario/tag/networks/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.me/en/diario/tag/openai/</loc>
   </url>
   <url>
@@ -338,6 +371,9 @@
     <loc>https://mdeangelis.me/en/diario/tag/privacy/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.me/en/diario/tag/programming/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.me/en/diario/tag/rust/</loc>
   </url>
   <url>
@@ -345,6 +381,9 @@
   </url>
   <url>
     <loc>https://mdeangelis.me/en/diario/tag/simone-rizzo/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/smes/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.me/en/diario/tag/software/</loc>
@@ -359,7 +398,7 @@
     <loc>https://mdeangelis.me/en/diario/tag/vibecoding/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.me/en/diario/tag/work/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/videogames/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.me/en/diario/tag/workstation/</loc>

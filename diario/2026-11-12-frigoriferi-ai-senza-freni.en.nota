@@ -1,0 +1,87 @@
+titolo: Fridges at 50 Degrees and AI Without Brakes: Who Protects Those Caught in the Middle?
+data: 2026-11-12
+ora: 21:42
+tipo: cronaca
+tag: cybersecurity, ai, smes, networks, geopolitics
+sommario: From the tsunami of Black October to the cyber-feudalism of Project Glasswing: why small businesses and ordinary citizens are being crushed between swarms of autonomous agents and super-shields reserved for a chosen few.
+---
+
+In the last few days, the line between a cyberattack and sabotage of the physical world has definitively collapsed. We are no longer talking about simple temporary outages: in several supermarket chains and shopping centres across Europe and here in Italy, someone remotely broke into refrigeration control systems, tampered with the defrost cycle and pushed the fridge counters to *around 50 degrees*, forcing tonnes of meat, fish and frozen food to be thrown away. A few days earlier, on the *Binance* exchange, the biggest theft in history played out, with *6 billion dollars* vanishing in a single blow.
+
+And this is only the peak of what insiders have dubbed the "Black October" of cybersecurity: fourteen days of fire in which major American banks (*JPMorgan*, *Morgan Stanley*, *Bank of America*) were attacked and *Quest Diagnostics* was breached, exposing the clinical data of patients from half of America's hospitals.
+
+Looking under the hood of this perfect storm, it becomes clear that we are not facing the usual wave of cybercrime, but a brutal paradigm shift.
+
+# 1. The hole in the foundations: PHP, Node.js and the cloud supply chain
+
+The first element of fragility lies in the very foundations the internet rests on. During Black October, the two pillars that support the vast majority of web and business services came down:
+
+- *The decade-old PHP flaw (`PHP-to-shell`)*: inside PHP — the language that runs around *70% of the world's websites*, including the entire WordPress ecosystem — a critical vulnerability had been hiding for over ten years. Anyone exploiting it could open a _reverse shell_ and walk straight into the server with *absolute Administrator (`admin`) permissions*, copying databases and passwords and leaving without the slightest trace in the logs. The flaw looked so devastating that government authorities advised pulling the plug and taking unpatched PHP servers offline.
+- *The attack on `Node.js` and AI inference providers*: at the same time, a coordinated offensive hit `Node.js` (used for much of modern web apps) and the entire cloud supply chain. They modified the *LiteLLM* binaries to steal credentials from those running inference on language models; they breached *OpenCode* and tampered on GitHub with the files of the command-line program of the European giant *OVHcloud*; and they got into *Railway*'s systems, accessing *environment variables* directly — the vault where developers keep API keys, database access and certificates — forcing thousands of sysadmins to wake up in the middle of the night with services down and rotate every single security key by hand.
+
+The drama of flaws in the source code of base frameworks (PHP, Node.js, C) is that ==nobody knows they are vulnerable until the flaw is discovered and made public==. And the instant the news breaks, the stopwatch starts between those racing to patch and those racing to break in.
+
+# 2. From the "hole-in-the-wall gang" to swarms of 10,000 clones
+
+Why does a vulnerability in PHP or in an industrial control panel do so much more damage today than three years ago? Because on the other side of the keyboard there are no longer only human beings.
+
+The new frontier AI models — like *Fable 5.2*, just released by Anthropic, or the Chinese *Kimi K3.1 Pro* from Moonshot AI — have moved past the simple chatbot phase: they are *autonomous agents* capable of using the terminal and the computer on their own.
+
+To grasp the scale of power: with a single prompt, Fable 5.2 developed an entire 3D triple-A video game in 8 hours (spending 550 dollars of API to generate models, lighting, physics and sounds); in another test it orchestrated *1,000 sub-agents in parallel* to write from scratch, starting from an empty folder, a *complete operating system* capable of booting on a laptop and managing network, file system, webcam and printers. In 30 hours it even formalised Fermat's Last Theorem at 100%.
+
+Now flip that power to the dark side. If it once took an organised hacker group and months of study to hit a target, today a single ill-intentioned person can take an open model, strip away its moral blocks and unleash *10,000 autonomous agents in parallel* that scan the entire global network in milliseconds, write exploits automatically and get into servers before a system administrator has even finished reading the security bulletin.
+
+---
+
+# 3. The feudalism of shields: Mythos 5.2, GPT-6 Cyber and China
+
+To defend yourself from a swarm of ten thousand hostile agents, you cannot use the "well-behaved" AI model full of _guardrails_ sold to the public for 20 dollars a month: a model that refuses on policy grounds to generate a malicious payload cannot even do _red teaming_ on your network to find the holes before the criminals do.
+
+So the tech giants have split Artificial Intelligence into two social classes:
+
+| Model / Project | Origin | Cyber Features | Who Can Use It |
+|--------------------|:-------:|-----------------------|----------------|
+| *Mythos 5.2* | USA (Anthropic) | Same model as Fable 5.2, but without the additional protections for cybersecurity and biology: designed for very high-level attack/defence. | Only the giants admitted to the restricted *Project Glasswing* consortium. |
+| *GPT-6 Cyber* | USA (OpenAI) | Found on its own *81 serious zero-days in Firefox* and dozens of _privilege escalations_ in the *Linux* kernel. | Reserved for government bodies and selected infrastructure. |
+| *Kimi K3.1 Pro* (API vs Open) | China (Moonshot) | 2.8-trillion-parameter MoE; *90.5%* on the xdev-bench-hard attack test (before the cyber data cleanup). | Full power via controlled API; *castrated* in the _open-weight_ version. |
+| *Mistral Large* (Sovereign) | Europe / Italy | _Open-weight_ models brought in-house without commercial blocks and trained on Threat Intelligence. | NATO, defence, major telcos and national supercomputers (e.g. Tecnopolo Bologna / Leonardo). |
+
+The Chinese case of *Kimi K3.1 Pro* is emblematic: it costs five times less than its American rivals (2\$ input and 10\$ output per million tokens against the 10\$/50\$ of US models), but when Moonshot AI saw how lethal it was in cyberattacks it decided, for the first time in history, to apply a *"preventive lobotomy"* to the freely downloadable (_open-weight_) version. They removed the cybersecurity data corpora from both training stages, bringing its offensive capabilities down from 90.5% to 81%.
+
+> [!nota]
+> At the same time, the USA raised *anti-distillation* barricades around Fable and Mythos — monitoring geolocation and query patterns — to prevent hostile laboratories from using hundreds of thousands of fake accounts to "steal" the American models' answers and train their own, a phenomenon now classified as a national security risk.
+
+The problem is that "castrating" open-weight models only stops the small fish: a structured criminal organisation can download the weights of Kimi or GLM, remove every residue of alignment (_uncensored_) and spend a few days of _fine-tuning_ on its own datasets of exploits and zero-day vulnerabilities, reactivating a lethal offensive weapon that answers only to them.
+
+# 4. The trap for those "In the Middle": Italian SMEs and citizens
+
+If we look at the map of power from above, the situation for our economic fabric is dramatic:
+
+1. *At the top are the Super Enterprises and Critical Infrastructures*: the big investment banks, the global cloud providers and, in Italy, giants like Enel, Terna, Snam, Leonardo or the major telcos. They have access to _Project Glasswing_, to _Mythos 5.2_, to _GPT-6 Cyber_ or to the sovereign instances of _Mistral_ running on national supercomputers (like the ACN's *IT4LIA* project in Bologna or the _davinci-1_ cluster). They have SOCs active 24/7 and fight fire with fire.
+2. *Outside the walls are the Raiders*: criminal groups and APTs launching fleets of 10,000 _uncensored_ agents at almost zero cost.
+3. *In the middle is 99% of the country*: manufacturing *Small and Medium Enterprises (SMEs)*, craftspeople, professional firms, logistics, supermarkets, the small local *cooperative bank* around the corner, municipalities, local health authorities and individual citizens.
+
+Those in the middle are locked out of the castle. An Italian SME has no permission to buy Mythos 5.2 or GPT-6 Cyber to armour its servers; it can only use the "castrated" commercial models that refuse to simulate a real attack. Often it has a single IT technician (or an external consultant looking after dozens of companies) and a budget cut to the bone.
+
+When a critical CVE is published for PHP or for a perimeter firewall, the timeline is a sentence already written:
+- *Minute 5*: the large critical infrastructures have already applied the patch automatically thanks to their dedicated AI systems.
+- *Minute 10*: the hackers' swarms of _uncensored_ agents have already written the exploit and started breaking in across the board wherever anyone is still exposed.
+- *Day 4 (or Day 7)*: the technician at the Italian SME or the local provider reads the news and schedules the maintenance window to update the server without stopping the offices. *But it is already too late*: the hostile agents got in four days earlier with administrator permissions, exfiltrated the entire database, modified the IBANs on invoices in the email flows (_BEC_) or pushed the warehouse fridges to 50 degrees.
+
+---
+
+# 5. The three ways out and the shadow of the Great Reset
+
+Faced with an automated war in which attack travels at the speed of silicon and elite defence is a privilege for the few, only three possible roads remain:
+
+- *Option 1 — The Disarmament Treaty and the democratisation of shields*: a global agreement between the USA, China and Europe to structurally limit, at pre-training level, the offensive capabilities of released models, accompanied by the creation of automatic AI defence systems accessible to SMEs, local banks and provincial hospitals too.
+- *Option 2 — The Big Brother Dome*: the creation of a national or supranational superstructure in which government mega-agents inspect and filter all internet traffic upstream, before it reaches the routers of companies and citizens. It would save us from hackers, but at the price of handing our entire digital life over to a permanent mass surveillance and inspection apparatus.
+- *Option 3 — Switch everything off and start again from scratch (The Great Reset of the Net)*: and here the lucid prophecy of *Fabio Ghioni*[^ghioni] comes back to mind. When you see devastating attacks — like the deliberate defrosting of supermarket fridge counters or the blocking of entire platforms — in which *nobody asks for a ransom*, you understand that the motive is not money, but the demolition of the system.
+
+Having delegated every aspect of our lives (registry, healthcare, savings, food) to an endless chain of vulnerable private technology providers, and having layered forty years of software on insecure protocols, we have built a giant with feet of clay which, as Ghioni used to say, =="as it is, it can no longer be cured"==.
+
+Continuing to patch PHP or add new layers of AI on top of a sieve is no longer enough. These purely destructive attacks seem to have a precise goal: to strip institutions of the illusion of control and drive businesses and citizens to such a level of exasperation and helplessness as to make collapse inevitable, forcing the world to *pull the plug and rebuild a New Net from zero* on completely different foundations.
+
+All that remains to understand is who will protect the 99% of us caught in the middle while the old digital world burns, and above all who will write the rules when the new switch is turned back on.
+
+[^ghioni]: I explored Fabio Ghioni's thinking and its link with no-ransom attacks in the twin post: [The system can no longer be cured: Ghioni's prophecy and the Great Reset of the net](/diario/2026-11-12-il-sistema-non-e-piu-curabile/).
