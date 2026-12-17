@@ -692,6 +692,24 @@ def _corpo(ctx: _Contesto, righe: list, inizio: int) -> tuple:
 
 # ---------------------------------------------------------------- ingresso
 
+_PAROLE_LINGUA = {
+    "it": set("il lo la i gli le di che e non per con una uno del della dei delle sono come anche più ma se ci si ne al alla nel nella questo questa quello".split()),
+    "en": set("the and of to in is you that it he was for on are as with his they this have from one had by words but not what all were we when your can said there use an each which she do how their if will up other about out many then them these so some her would make like him into time has look two more write go see number no way could people my than first water been call who oil its now find long down day did get come made may part".split()),
+}
+
+
+def lingua_sospetta(testo: str, lingua: str) -> bool:
+    """Vero se il testo sembra scritto nell'altra lingua (file IT/EN invertiti).
+
+    Conta solo le paroline più frequenti: serve a fermare la pubblicazione di
+    un post inglese nel file italiano (o viceversa), non a giudicare lo stile.
+    Le bozze sono esenti: la traduzione nasce come copia dell'italiano."""
+    parole = re.findall(r"[a-zàèéìòù']+", testo.lower())
+    conti = {l: sum(1 for w in parole if w in _PAROLE_LINGUA[l]) for l in _PAROLE_LINGUA}
+    altra = "en" if lingua == "it" else "it"
+    return conti[altra] >= 12 and conti[altra] > conti[lingua] * 2.5
+
+
 def leggi(nome_file: str, contenuto: str, media=None, numeri_riga: bool = False) -> Nota:
     """Interpreta il testo di una nota. Solleva ErroreNota se qualcosa non va.
 
@@ -771,6 +789,13 @@ def leggi(nome_file: str, contenuto: str, media=None, numeri_riga: bool = False)
             raise ErroreNota(nome_file, n, f"sommario oltre {MAX_SOMMARIO} caratteri")
     else:
         sommario = primo if len(primo) <= 180 else primo[:177].rsplit(" ", 1)[0] + "…"
+
+    if not bozza and lingua_sospetta(titolo + " " + sommario + " " + "\n".join(righe[fine_testa:]), lingua):
+        altra = "inglese" if lingua == "it" else "italiano"
+        raise ErroreNota(nome_file, 1, f"il testo sembra in {altra} ma il file è "
+                                       f"{'italiano' if lingua == 'it' else 'inglese (.en.nota)'}: "
+                                       "controlla di non aver invertito le due lingue "
+                                       "(oppure lascialo in bozza finché non è tradotto)")
 
     return Nota(file=nome_file, slug=slug, titolo=titolo, data=data,
                 tipo=tipo, tag=tag, sommario=sommario, bozza=bozza, html=html_corpo,

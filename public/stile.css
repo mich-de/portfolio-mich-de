@@ -2333,3 +2333,74 @@ html {
     box-shadow: inset 3px 0 0 var(--rame);
   }
 }
+
+/* ---------- Post: testata leggibile, lingua e condivisione ---------- */
+.post-testa { margin-bottom: 2rem; }
+.post-meta {
+  display: flex; flex-wrap: wrap; gap: 0.35rem 0.6ch;
+  margin: 0 0 0.9rem; color: var(--tenue); font-size: 0.875rem;
+}
+.nota .post-testa .nota-titolo { margin-bottom: 0.8rem; }
+.post-sommario {
+  margin: 0 0 1.25rem; max-width: 62ch;
+  color: var(--testo); font-size: 1.0625rem; line-height: 1.65;
+}
+.post-azioni {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0.75rem 1.25rem; padding: 0.8rem 0;
+  border-top: 1px dashed var(--bordo); border-bottom: 1px dashed var(--bordo);
+}
+.lingua-post {
+  display: inline-flex; margin: 0; overflow: hidden;
+  border: 1px solid var(--linee); border-radius: 999px; font-size: 0.8125rem; font-weight: 700;
+}
+.lingua-post .lingua-qui,
+.lingua-post a { padding: 0.55rem 0.95rem; line-height: 1; }
+.lingua-post .lingua-qui { background: var(--rame); color: var(--fondo); }
+.lingua-post a { color: var(--rame-chiaro); text-decoration: none; }
+.lingua-post a:hover { background: var(--pannello-alto); color: var(--perla); }
+.condividi { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.condividi-titolo { color: var(--commento); font-size: 0.8125rem; }
+.condividi ul {
+  display: flex; flex-wrap: wrap; gap: 0.45rem;
+  margin: 0; padding: 0; list-style: none;
+}
+.nota .condividi-btn {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  padding: 0.5rem 0.85rem; border: 1px solid var(--bordo); border-radius: 999px;
+  background: var(--pannello); color: var(--testo);
+  font-size: 0.8125rem; font-weight: 700; line-height: 1; text-decoration: none;
+}
+.nota .condividi-btn::after { content: none; }
+.nota .condividi-btn:hover,
+.nota .condividi-btn:focus-visible {
+  border-color: var(--rame); background: var(--pannello-alto); color: var(--rame-chiaro);
+}
+.condividi-basso {
+  margin-top: 2.5rem; padding-top: 1rem; border-top: 1px dashed var(--bordo);
+}
+.commit-dettagli { max-width: 70ch; margin-top: 2rem; color: var(--tenue); font-size: 0.875rem; }
+.commit-dettagli summary { cursor: pointer; padding: 0.5rem 0; }
+.commit-dettagli summary:hover { color: var(--perla); }
+.commit-dettagli .commit { margin: 0.5rem 0 0; }
+.log-lingue {
+  padding: 0.1rem 0.45rem; border: 1px solid rgb(169 196 171 / 0.45); border-radius: 999px;
+  color: var(--salvia); font-size: 0.75rem; font-weight: 700; white-space: nowrap;
+}
+@media (max-width: 40rem) {
+  .diario { padding-top: 1.25rem; }
+  .nota { font-size: 1rem; line-height: 1.75; }
+  .nota-titolo { font-size: clamp(1.65rem, 8vw, 2.2rem); }
+  .post-sommario { font-size: 1rem; }
+  .log-voce { padding-left: 2.2ch; padding-bottom: 1.6rem; }
+  .log-scheda { padding: 0.95rem 1rem 0.85rem; }
+  .log-scheda.con-mini { grid-template-columns: minmax(0, 1fr); }
+  .log-mini { aspect-ratio: 16 / 9; }
+  .vicini a { grid-template-columns: minmax(0, 1fr); row-gap: 0.1rem; padding: 0.6rem 0.5rem; }
+  .oneline a { grid-template-columns: minmax(0, 1fr) auto; }
+  .oneline .log-hash { display: none; }
+}
+.lingua-post a::before { content: none; }
+.nota .condividi li { padding-left: 0; }
+.nota .condividi li::before { content: none; }
+.nota .condividi a[target]::after { content: none; }

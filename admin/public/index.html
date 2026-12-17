@@ -22,7 +22,14 @@
 
   <div class="ed-corpo">
     <aside class="ed-lato" aria-label="File">
-      <h2 class="ed-titoletto">post</h2>
+      <h2 class="ed-titoletto">post <span id="riepilogo-post" class="ed-riepilogo"></span></h2>
+      <input type="search" id="cerca-post" class="ed-cerca" placeholder="cerca titolo o tag…" aria-label="Cerca post" autocomplete="off">
+      <div class="ed-filtri" role="group" aria-label="Filtro post">
+        <button type="button" data-filtro="tutti" aria-pressed="true">tutti</button>
+        <button type="button" data-filtro="senza-en" aria-pressed="false">senza EN</button>
+        <button type="button" data-filtro="bozze" aria-pressed="false">bozze</button>
+        <button type="button" data-filtro="completi" aria-pressed="false">IT+EN</button>
+      </div>
       <ul class="ed-elenco" id="elenco-post"><li class="ed-vuoto">caricamento…</li></ul>
 
       <h2 class="ed-titoletto">media</h2>
@@ -80,15 +87,21 @@
         <button type="button" class="ed-vista-btn" data-col="it" aria-pressed="true">italiano</button>
         <button type="button" class="ed-vista-btn" data-col="en" aria-pressed="true">english</button>
         <button type="button" class="ed-vista-btn" data-col="vista" aria-pressed="true">anteprima</button>
+        <span class="ed-viste-sep" aria-hidden="true">|</span>
+        <span class="ed-anteprima-lingua">anteprima:
+          <button type="button" id="ant-it" aria-pressed="true">IT</button>
+          <button type="button" id="ant-en" aria-pressed="false">EN</button>
+        </span>
+        <label class="ed-sync"><input type="checkbox" id="sync-scroll"> scorri insieme</label>
       </div>
       <div class="ed-area" id="area">
         <div class="ed-colonna" data-col="it">
-          <p class="ed-col-testa"><span class="ed-col-lingua">IT</span> <span id="file-it">—</span></p>
+          <p class="ed-col-testa"><span class="ed-col-lingua">IT</span> <span id="file-it">—</span> <span class="ed-col-stato" id="stato-it"></span></p>
           <textarea id="testo-it" class="ed-testo" spellcheck="true" lang="it" disabled
                     aria-label="Testo italiano del post, in formato Nota" placeholder="Apri un post a sinistra o creane uno nuovo."></textarea>
         </div>
         <div class="ed-colonna" data-col="en">
-          <p class="ed-col-testa"><span class="ed-col-lingua">EN</span> <span id="file-en">—</span></p>
+          <p class="ed-col-testa"><span class="ed-col-lingua">EN</span> <span id="file-en">—</span> <span class="ed-col-stato" id="stato-en"></span></p>
           <textarea id="testo-en" class="ed-testo" spellcheck="true" lang="en" disabled
                     aria-label="English text of the post, in Nota format" placeholder="Nessuna traduzione inglese."></textarea>
           <p class="ed-crea" id="crea-en" hidden>

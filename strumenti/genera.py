@@ -15,6 +15,7 @@ import re
 import shutil
 import sys
 import unicodedata
+import urllib.parse
 from html import escape
 from pathlib import Path
 
@@ -23,7 +24,7 @@ import nota  # il linguaggio del diario, accanto a questo file
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
-SITE = "https://mdeangelis.vercel.app"
+SITE = "https://mdeangelis.me"
 
 # (nome file, link, icona Font Awesome in strumenti/icone/, classe colore, profilo, azione)
 LINK_MUSICA = [
@@ -602,7 +603,7 @@ DIA = {
         "a_simili": "Post simili", "a_altri": "Altri post",
         "feed": "Diario di MDEANGELIS", "feed_link": "feed atom",
         "altra": "Read in English", "altra_lingua": "en",
-        "skip": "Vai al contenuto", "nav_label": "Sezioni",
+        "skip": "Vai al contenuto", "nav_label": "Sezioni", "condividi": "Condividi", "dettagli": "dettagli del commit",
     },
     "en": {
         "lingua": "en", "locale": "en_US", "base": "/en/diario/", "casa": "/en/",
@@ -636,7 +637,7 @@ DIA = {
         "a_simili": "Similar posts", "a_altri": "More posts",
         "feed": "MDEANGELIS's journal", "feed_link": "atom feed",
         "altra": "Read in Italian", "altra_lingua": "it",
-        "skip": "Skip to content", "nav_label": "Sections",
+        "skip": "Skip to content", "nav_label": "Sections", "condividi": "Share", "dettagli": "commit details",
     },
 }
 # compatibilità: i nomi usati altrove e nei test
@@ -903,9 +904,14 @@ def voce_log(n, primo: bool) -> str:
         c = MEDIA[n.copertina]
         miniatura = (f'\n            <img class="log-mini" src="{e(nota.PERCORSO_MEDIA + c.nome)}" alt="" '
                      f'width="{c.larghezza}" height="{c.altezza}" loading="lazy" decoding="async">')
+    badge = ""
+    if n.lingua == "it" and n.slug in TRADUZIONI:
+        badge = ' <span class="log-lingue" title="Disponibile anche in inglese">IT · EN</span>'
+    elif n.lingua == "en":
+        badge = ' <span class="log-lingue" title="Also available in Italian">EN · IT</span>'
     return f"""        <li class="log-voce">
           <p class="log-commit"><span class="log-parola" aria-hidden="true">commit </span><span class="log-hash" aria-hidden="true">{n.hash[:7]}</span> {riferimenti(n, primo)}</p>
-          <p class="log-meta"><span class="log-chiave" aria-hidden="true">Date:   </span><time datetime="{istante(n)}">{data_breve(n.data, n.lingua)}{" " + n.ora if n.ora else ""}</time>, {n.minuti} {D["min_lettura"]}</p>
+          <p class="log-meta"><span class="log-chiave" aria-hidden="true">Date:   </span><time datetime="{istante(n)}">{data_breve(n.data, n.lingua)}{" " + n.ora if n.ora else ""}</time>, {n.minuti} {D["min_lettura"]}{badge}</p>
           <article class="log-scheda{" con-mini" if n.copertina else ""}">
             <div class="log-testo">
               <h2 class="log-titolo"><a href="{indirizzo(n)}">{e(n.titolo)}</a></h2>
@@ -1068,6 +1074,30 @@ def pagina_indice(note: list, tutte: list, ramo=None, tag=None, lingua: str = "i
 """
 
 
+def condividi(n, dove: str = "alto") -> str:
+    """Tastini di condivisione: solo link, niente JavaScript né traccianti."""
+    D = DIA[n.lingua]
+    url = SITE + indirizzo(n)
+    q = urllib.parse.quote
+    testo = q(n.titolo)
+    u = q(url, safe="")
+    reti = [
+        ("WhatsApp", "https://wa.me/?text=" + q(n.titolo + " " + url)),
+        ("Telegram", "https://t.me/share/url?url=" + u + "&text=" + testo),
+        ("X", "https://twitter.com/intent/tweet?text=" + testo + "&url=" + u),
+        ("Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + u),
+        ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + u),
+        ("Email", "mailto:?subject=" + testo + "&body=" + q(n.sommario + "\n\n" + url)),
+    ]
+    voci = "".join(
+        f'<li><a class="condividi-btn" href="{e(href)}" target="_blank" rel="noopener noreferrer" '
+        f'aria-label="{e(D["condividi"])}: {nome}">{nome}</a></li>'
+        for nome, href in reti)
+    return (f'<nav class="condividi condividi-{dove}" aria-label="{e(D["condividi"])}">'
+            f'<span class="condividi-titolo" aria-hidden="true">$ {e(D["condividi"].lower())}:</span>'
+            f'<ul>{voci}</ul></nav>')
+
+
 def pagina_post(n, piu_nuovo, piu_vecchio, tutte=(), altra=None) -> str:
     """altra: lo stesso post nell'altra lingua, se esiste (link e hreflang)."""
     D = DIA[n.lingua]
@@ -1113,8 +1143,11 @@ def pagina_post(n, piu_nuovo, piu_vecchio, tutte=(), altra=None) -> str:
     if altra is not None:
         altra_url = indirizzo(altra)
         altre[altra.lingua] = altra_url
-        lingua_html = (f'\n    <p class="lingua-post"><a href="{altra_url}" hreflang="{altra.lingua}" '
-                       f'lang="{altra.lingua}">{e(D["altra"])}</a></p>')
+        qui = n.lingua.upper()
+        la = altra.lingua.upper()
+        lingua_html = (f'<p class="lingua-post"><span class="lingua-qui" aria-current="true">{qui}</span>'
+                       f'<a href="{altra_url}" hreflang="{altra.lingua}" lang="{altra.lingua}" '
+                       f'aria-label="{e(D["altra"])}">{la}</a></p>')
     return f"""{testa(n.titolo + " | " + D["nome"] + " | MDEANGELIS", n.sommario, indirizzo(n),
                  og_tipo="article", noindex=n.bozza, extra=extra, immagine=immagine,
                  lingua=n.lingua, alternative=altre)}
@@ -1124,18 +1157,28 @@ def pagina_post(n, piu_nuovo, piu_vecchio, tutte=(), altra=None) -> str:
   <main id="contenuto" class="diario">
     {apertura("git show " + n.hash[:7], D["parole"].format(n.parole, n.minuti))}{avviso}
     {prompt("git show " + n.hash[:7], cartella(n.lingua))}
-    <dl class="commit">
-      <div><dt>commit</dt><dd class="log-hash">{n.hash}</dd></div>
-      <div><dt>Author:</dt><dd>{AUTORE}</dd></div>
-      <div><dt>Date:</dt><dd><time datetime="{istante(n)}">{data_lunga(n.data, n.lingua)}{D["ore"] + n.ora if n.ora else ""}</time></dd></div>
-      <div><dt>{D["ramo"]}</dt><dd><a class="ref-ramo" href="{base}{ramo}/">{ramo}</a> <span class="commento"># {e(descr_ramo)}</span></dd></div>{riga_tag}
-      <div><dt>{D["lettura"]}</dt><dd>~{n.minuti} min</dd></div>
-    </dl>{lingua_html}
-
     <article class="nota" aria-labelledby="t-nota">
-      <h1 id="t-nota" class="nota-titolo">{e(n.titolo)}</h1>{copertina}
+      <header class="post-testa">
+        <p class="post-meta"><time datetime="{istante(n)}">{data_breve(n.data, n.lingua)}{D["ore"] + n.ora if n.ora else ""}</time>
+          <span aria-hidden="true">·</span> ~{n.minuti} min
+          <span aria-hidden="true">·</span> <a class="ref-ramo" href="{base}{ramo}/">{ramo}</a></p>
+        <h1 id="t-nota" class="nota-titolo">{e(n.titolo)}</h1>
+        <p class="post-sommario">{e(n.sommario)}</p>
+        <div class="post-azioni">{lingua_html}{condividi(n)}</div>
+      </header>{copertina}
 {html_post(n)}
+      {condividi(n, "basso")}
     </article>
+    <details class="commit-dettagli">
+      <summary><span class="log-hash">{n.hash[:7]}</span> {e(D["dettagli"])}</summary>
+      <dl class="commit">
+        <div><dt>commit</dt><dd class="log-hash">{n.hash}</dd></div>
+        <div><dt>Author:</dt><dd>{AUTORE}</dd></div>
+        <div><dt>Date:</dt><dd><time datetime="{istante(n)}">{data_lunga(n.data, n.lingua)}{D["ore"] + n.ora if n.ora else ""}</time></dd></div>
+        <div><dt>{D["ramo"]}</dt><dd><a class="ref-ramo" href="{base}{ramo}/">{ramo}</a> <span class="commento"># {e(descr_ramo)}</span></dd></div>{riga_tag}
+        <div><dt>{D["lettura"]}</dt><dd>~{n.minuti} min</dd></div>
+      </dl>
+    </details>
 {fine_tag}{vicini_html}
 
     {prompt('cd .. <span class="cursore"></span>', cartella(n.lingua))}

@@ -149,7 +149,13 @@ class Traduzioni(unittest.TestCase):
         genera.TRADUZIONI[en.slug] = en
         it_html = genera.pagina_post(self.IT, None, None, [self.IT], en)
         self.assertIn('<link rel="alternate" hreflang="en" href="' + genera.SITE + '/en/diario/2026-11-12-ciao/">', it_html)
-        self.assertIn('class="lingua-post"><a href="/en/diario/2026-11-12-ciao/"', it_html)
+        self.assertIn('class="lingua-post"><span class="lingua-qui"', it_html)
+        self.assertIn('<a href="/en/diario/2026-11-12-ciao/" hreflang="en"', it_html)
+        for rete in ("wa.me", "t.me/share", "twitter.com/intent", "facebook.com/sharer",
+                     "linkedin.com/sharing", "mailto:"):
+            self.assertIn(rete, it_html)
+        self.assertIn("https%3A%2F%2Fmdeangelis.me%2Fdiario%2F2026-11-12-ciao%2F", it_html)
+        self.assertIn('class="post-sommario"', it_html)
         en_html = genera.pagina_post(en, None, None, [en], self.IT)
         self.assertIn('<html lang="en">', en_html)
         self.assertIn('Read in Italian', en_html)

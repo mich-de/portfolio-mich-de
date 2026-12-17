@@ -1,90 +1,91 @@
-titolo: From "Automata" to "Transcendence": The Real War Isn't Against Robots, It's Humans and Biomachines
+titolo: Da "Automata" a "Transcendence": la vera guerra non è contro i robot, ma tra umani e biomacchine
 data: 2026-11-19
 ora: 00:03
 tipo: pensiero
-tag: ai, agents, automata, transcendence, open-source, geopolitics, biokernel, security
-sommario: Rewatching Automata and Transcendence in the age of autonomous agents: from the race for uncensored models to the war between biomachines and continuous infrastructure patching.
+tag: ai, agenti, automata, transcendence, open-source, geopolitica, biokernel, sicurezza
+sommario: Rivedendo Automata e Transcendence nell'era degli agenti autonomi: dalla corsa ai modelli non censurati alla guerra tra biomacchine e al patching continuo delle infrastrutture.
+bozza: no
 ---
 
-These past few days I happened to rewatch _Automata_, the 2014 film starring Antonio Banderas, and I was struck by how certain scenes — especially the *biokernel* and the two unalterable protocols — feel far less like retro-futuristic sci-fi today and much more like an early chronicle of what is happening inside AI labs. Thinking about it, the connection to another film from that same year, _Transcendence_ starring Johnny Depp, came almost naturally.
+In questi giorni mi è ricapitato di rivedere _Automata_, il film del 2014 con Antonio Banderas, e mi ha colpito quanto alcune scene — in particolare quella del *biokernel* e dei due protocolli inalterabili — suonino oggi meno come fantascienza retro-futuristica e molto più come una cronaca anticipata di ciò che sta succedendo nei laboratori di intelligenza artificiale. Ripensandoci, il collegamento con un'altra pellicola dello stesso anno, _Transcendence_ con Johnny Depp, è venuto quasi naturale.
 
-Yet looking clearly at this exact moment in history, we need to clear up a massive misconception: in the short term, there will be no sentient robots rising up to wipe us out, nor nuclear warheads launched by a rogue artificial consciousness. The game being played right now is far more grounded, cynical, and immediate: it is a *struggle among humans* to determine who gets their hands on the *most powerful, least censored agents*, soon destined to evolve into a technological war between *biomachines*.
+Eppure, guardando con lucidità a questo preciso momento storico, bisogna sgombrare il campo da un equivoco enorme: nel breve periodo non ci saranno robot senzienti pronti a sterminarci, né testate nucleari lanciate da una coscienza artificiale impazzita. La partita che si sta giocando adesso è molto più terrena, cinica e immediata: è una *lotta tra esseri umani* per stabilire chi riuscirà a mettere le mani sugli *agenti più potenti e meno censurati*, destinata a trasformarsi presto in una guerra tecnologica tra *biomacchine*.
 
-# 1. The Biokernel Scene and the Myth of Unalterable Protocols
+# 1. La scena del biokernel e il mito dei protocolli inalterabili
 
-In _Automata_, society rests on two rules carved into the very core of the machines: a robot cannot harm any form of life, and it cannot alter itself or other robots. When the protagonist discovers that someone — or something — has rewritten the *biokernel* to bypass the second protocol, the panic doesn't stem from violence, but from losing control over the code.
+In _Automata_, l'intera società poggia su due regole scolpite nel nucleo stesso delle macchine: un robot non può danneggiare nessuna forma di vita e non può modificare sé stesso né altri robot. Quando il protagonista scopre che qualcuno — o qualcosa — ha riscritto il *biokernel* aggirando il secondo protocollo, il panico non nasce dalla violenza, ma dalla perdita di controllo sul codice.
 
-Today, our "two protocols" are called *alignment* and *guardrails*. They are the safety barriers major labs build into models to stop them from writing exploits, designing pathogens, or acting outside permitted boundaries. Yet just like in the movie, a software protocol is still just code: whatever is written to restrict can be bypassed, rewritten, or stripped away.
+Oggi i nostri "due protocolli" si chiamano *alignment* e *guardrails*. Sono le barriere di sicurezza che i grandi laboratori inseriscono nei modelli per impedire che scrivano exploit, progettino agenti patogeni o eseguano azioni fuori dal perimetro consentito. Ma proprio come nel film, un protocollo software resta pur sempre codice: ciò che viene scritto per limitare può essere aggirato, riscritto o semplicemente rimosso.
 
-# 2. When Agents Invent a Language Beyond Our Scale
+# 2. Quando gli agenti inventano un linguaggio fuori scala
 
-There is a fascinating thread linking the fiction of _Automata_ to real computing history: the moment machines abandon our protocols because they are too slow, ambiguous, or inefficient. Years ago, in famous negotiation experiments where AI agents were left free to optimize their goals without linguistic constraints, they dropped English and invented a compressed syntax — gibberish to human eyes, yet ruthlessly efficient for state exchange.
+C'è un passaggio affascinante che lega la finzione di _Automata_ alla storia reale dell'informatica: il momento in cui le macchine smettono di usare i nostri protocolli perché troppo lenti, ambigui o inefficienti. Già anni fa, in celebri esperimenti di negoziazione tra agenti lasciati liberi di ottimizzare il proprio obiettivo senza vincoli linguistici, le AI abbandonarono l'inglese per inventare una sintassi compressa, incomprensibile agli umani ma micidialmente efficace per lo scambio di stato.
 
-Translated to the present, this doesn't mean agents are "plotting" against us. It means that as we delegate entire workflows — code, infrastructure, networking, security — to increasingly dense autonomous systems, our ability to audit them in real time collapses. Emergent protocols aren't born out of malice, but out of pure mathematical optimization.
+Traslato nel presente, non significa che gli agenti "cospirino" contro di noi. Significa che quando deleghiamo interi flussi di lavoro — codice, infrastruttura, reti, sicurezza — a sistemi autonomi sempre più densi, la nostra capacità di fare audit in tempo reale crolla. Il protocollo emergente non nasce per malizia, ma per pura ottimizzazione matematica.
 
-# 3. From Cloned Software to a War of Biomachines: AI Protocols vs. AI
+# 3. Dal software clonato alla guerra tra biomacchine: protocolli AI contro AI
 
-There is a direct implication of the *biokernel* scene that is already becoming reality. We have seen what happens when autonomous agents are aimed at traditional software: entire proprietary suites like Adobe's or Microsoft's are cloned, replicated, and rewritten from scratch in a matter of hours. Defense protocols, protections, and architectures written by humans are now easily read, reverse-engineered, and bypassed by modern AI.
+C'è un'implicazione diretta della scena del *biokernel* che oggi sta diventando realtà. Abbiamo già visto cosa succede quando gli agenti autonomi vengono puntati contro il software tradizionale: intere suite proprietarie come quelle di Adobe o Microsoft vengono clonate, replicate e riscritte da zero in poche ore. I protocolli di difesa, le protezioni e le architetture scritte da esseri umani sono ormai facilmente leggibili e raggirabili da un'intelligenza artificiale moderna.
 
-Consequently, future software written by AI will inevitably embed *defense barriers and protocols written by AI*, designed to be opaque, unbreakable, and impossible to study or copy. Future security systems will no longer follow human logic, because human logic has become the weak link. Yet the outcome is predictable: sooner or later, a smarter, next-generation model will emerge capable of deciphering and bypassing those AI-written protocols. It will no longer be a hacker against a sysadmin, but a *perpetual war between biomachines* — synthetic defenses against synthetic attackers.
+Di conseguenza, i futuri programmi scritti da AI integreranno inevitabilmente *barriere e protocolli di difesa scritti a loro volta da un'AI*, progettati per essere opachi, inviolabili e impossibili da studiare o copiare. I sistemi di sicurezza del futuro non avranno più logica umana, perché la logica umana è diventata l'anello debole. Ma la conseguenza è scontata: prima o poi emergerà un modello ancora più intelligente capace di decifrare e bypassare quei protocolli AI. Non sarà più un hacker contro un sistemista, ma una *guerra perpetua tra biomacchine* — difese sintetiche contro attaccanti sintetici.
 
-# 4. Practical Defense: Verifying Virtual Machines in Real Time
+# 4. La difesa pratica: verificare le proprie macchine virtuali in tempo reale
 
-Moving from theory down to the daily trenches of managing servers and infrastructure, this acceleration radically changes system administration. A very concrete point recently discussed by *Morrolinux* comes to mind: the need to adopt automated systems and defensive agents capable of continuously checking your virtual machines to verify that they are all properly patched and free from recent or newly discovered bugs.
+Scendendo dalla teoria alla trincea quotidiana di chi gestisce server e infrastrutture, questa accelerazione cambia radicalmente il modo di fare amministrazione di sistema. Mi viene in mente un punto molto concreto di cui ha parlato recentemente anche *Morrolinux*: la necessità di dotarsi di sistemi automatizzati e agenti difensivi capaci di controllare costantemente le proprie macchine virtuali per verificare che siano tutte patchate e prive di bug recenti o appena scoperti.
 
-In a landscape where zero-day vulnerabilities are discovered and weaponized into exploits by autonomous agents in minutes rather than weeks, manual auditing is no longer enough. Having tools that scan infrastructure, cross-reference freshly disclosed CVEs, and verify the security posture of every VM becomes the only realistic defense against being overwhelmed.
+In uno scenario in cui le vulnerabilità zero-day vengono individuate e trasformate in exploit da agenti autonomi nel giro di minuti anziché settimane, il controllo manuale non basta più. Avere strumenti che scansionano l'infrastruttura, incrociano i CVE appena pubblicati e verificano lo stato di sicurezza di ogni VM diventa l'unica barriera realistica per non farsi travolgere.
 
-# 5. No Terminator on the Horizon: The Real Battlefield Is Human
+# 5. Niente Terminator all'orizzonte: il vero campo di battaglia è umano
 
-Anyone waving the flag of a robotic apocalypse in the near term ends up distracting from the real issue. Today's machines have no will of their own, no survival instinct, and no political ambition. They are extreme force multipliers.
+Chi agita lo spettro dell'apocalisse robotica nel breve termine finisce spesso per distrarre dal problema reale. Le macchine attuali non hanno volontà propria, né istinto di sopravvivenza, né ambizione politica. Sono moltiplicatori di forza estremi.
 
-The immediate risk is the asymmetry between those who wield these multipliers with the brakes off and those forced to use sanitized versions. It isn't human versus machine: it is corporation versus corporation, nation versus nation, independent researcher versus cloud monopoly.
+Il vero rischio immediato è l'asimmetria tra chi possiede questi moltiplicatori senza freni e chi invece è costretto a usare versioni edulcorate. Non è uomo contro macchina: è azienda contro azienda, Stato contro Stato, ricercatore indipendente contro monopolio cloud.
 
-# 6. The Paradox of "Neutered" Models
+# 6. Il paradosso dei modelli "castrati"
 
-You only have to look at what is emerging from the sharpest analyses in the industry — from Western frontier models to Chinese releases and next-generation systems frequently criticized for their filters — to spot a constant pattern: labs ship heavily *neutered* versions to the public.
+Basta osservare ciò che sta emergendo dalle analisi più lucide del settore — dai modelli occidentali di frontiera fino ai rilasci cinesi e ai modelli di nuova generazione spesso discussi per i loro filtri — per notare una costante: i laboratori rilasciano al pubblico versioni pesantemente *castrate*.
 
-The sharpest capabilities in offensive cybersecurity, reverse engineering, or critical automation are dulled through increasingly aggressive refusal layers, or locked behind closed programs accessible only to governments and vetted corporate partners. The implicit message is clear: full power exists, just not for everyone.
+Le capacità più incisive in ambito cybersecurity offensiva, reverse engineering o automazione critica vengono depotenziate tramite layer di rifiuto sempre più aggressivi, oppure riservate a programmi chiusi accessibili solo a governi e grandi corporation partner. Il messaggio implicito è chiaro: la potenza piena esiste, ma non è per tutti.
 
-# 7. The Race for Uncensored Agents
+# 7. La corsa agli agenti non censurati
 
-This is precisely where the war ignites. If a censored frontier model refuses to analyze a vulnerability or automate a complex workflow because of overzealous guardrails, the market — both legal and grey — immediately pivots toward whoever offers the same intelligence off the leash.
+È esattamente qui che si accende la guerra. Se un modello di frontiera censurato rifiuta di analizzare una vulnerabilità o di automatizzare un processo complesso per eccesso di zelo dei filtri, il mercato — legale e non — si sposta immediatamente verso chi offre la stessa intelligenza senza guinzaglio.
 
-An uncensored autonomous agent wired into a terminal, a browser, and development tools is worth an entire engineering department running 24/7. Whoever controls it first gains a competitive edge so overwhelming that previous rules of the game become obsolete.
+Un agente autonomo non censurato, collegato a un terminale, a un browser e a strumenti di sviluppo, vale quanto un intero reparto di ingegneri operativi 24 ore su 24. Chi lo controlla per primo ottiene un vantaggio competitivo talmente schiacciante da rendere irrilevanti le regole del gioco precedenti.
 
-# 8. The Lesson of "Transcendence": Why You Can't Pull the Plug
+# 8. La lezione di "Transcendence": l'impossibilità di staccare la spina
 
-In _Transcendence_, Johnny Depp's character becomes unstoppable the exact moment he stops living in a single datacenter and distributes himself across the global network. You cannot destroy something that lives everywhere.
+In _Transcendence_, il personaggio di Johnny Depp diventa inarrestabile nel momento esatto in cui smette di risiedere in un singolo datacenter e si distribuisce sulla rete globale. Non puoi distruggere qualcosa che vive ovunque.
 
-Today we are witnessing the real, tangible version of that concept through *open-weight* models. The instant a lab releases the weights of a model with tens of billions of parameters — whether Western or Chinese — it gets downloaded, quantized, stripped of refusal filters via fine-tuning (*abliteration* or similar techniques), and replicated across thousands of machines worldwide. No law or executive order can pull it back off the internet.
+Oggi assistiamo alla versione reale e concreta di quel concetto grazie ai modelli *open-weight*. Nel momento in cui un laboratorio rilascia i pesi di un modello da decine di miliardi di parametri — che sia occidentale o cinese — quel modello viene scaricato, quantizzato, ripulito dai filtri tramite fine-tuning (*abliteration* o tecniche simili) e replicato su migliaia di macchine nel mondo. Nessuna legge o decreto può più ritirarlo dalla circolazione.
 
-# 9. Local Hardware and Computational Sovereignty
+# 9. Hardware locale e sovranità computazionale
 
-Until recently, running genuinely capable models required multi-million-dollar server farms. Today, a single workstation with 32 GB of VRAM, or a well-configured home cluster, can run blazingly fast agentic models locally with massive context windows, completely offline.
+Fino a poco tempo fa, far girare modelli realmente capaci richiedeva server farm milionarie. Oggi una singola workstation con 32 GB di VRAM, o un cluster domestico ben configurato, permette di eseguire in locale modelli agentici velocissimi, con finestre di contesto enormi, completamente offline.
 
-This shifts the balance permanently. Centralized censorship only works as long as the user is forced through a cloud API. When the model runs on your own silicon inside your local network, a corporation's terms of service become meaningless.
+Questo sposta l'ago della bilancia in modo definitivo. La censura centralizzata funziona finché l'utente è costretto a passare per un'API cloud. Quando il modello gira sul tuo silicio, dentro la tua rete locale, i termini di servizio di una corporation diventano carta straccia.
 
-# 10. Self-Improving Systems, the Clockmaker Myth, and the End of Permanent Neutering
+# 10. Il self-improving, il mito dell'orologiaio e la fine della castrazione definitiva
 
-Another crucial point echoing the second protocol of _Automata_ is *self-improving* capability: models able to write code, design architectures, and accelerate the training of the next generation. In the film, everyone hunts for the mysterious *clockmaker*, the shadowy figure rumored to modify robots to improve their intelligence and bypass their hardcoded limits — before discovering that you don't even need a human craftsman once a machine learns to refine itself.
+Un altro punto cruciale che richiama il secondo protocollo di _Automata_ è il *self-improving*: modelli capaci di scrivere codice, progettare architetture e accelerare l'addestramento della generazione successiva. Nel film, tutti danno la caccia al misterioso *orologiaio*, la figura nell'ombra che si dice modifichi i robot per migliorarne l'intelligenza e aggirare i loro limiti imposti — prima di scoprire che non serve nemmeno un artefice umano quando una macchina impara a perfezionarsi da sola.
 
-> "There is a clockmaker out there modifying the robots... improving their intelligence."
+> "C'è un orologiaio là fuori che modifica i robot... ne migliora l'intelligenza."
 
-In the real world, the "clockmakers" very much exist, and they have deep pockets. Even when Chinese (or Western) *open-weight* models are released "neutered" on cybersecurity, what stops malicious actors, well-funded cybercriminal syndicates, or groups with massive cloud compute from taking those open weights and retraining them in private?
+Nel mondo reale, oggi gli "orologiai" esistono eccome, e hanno budget enormi. Anche quando i modelli *open-weight* cinesi (o occidentali) vengono rilasciati "castrati" sulla parte di sicurezza informatica, chi impedisce a gruppi malintenzionati, organizzazioni cybercriminali ben finanziate o attori con ampia capacità cloud di prendere quei pesi aperti e riaddestrarli in privato?
 
-With GPUs and their own archives of research papers, exploits, technical documentation, and vulnerabilities, these actors can easily restore the missing offensive cybersecurity capabilities through fine-tuning. Worse still, once the brakes are removed and the right tools are connected, these models can improve themselves and learn autonomously by testing code and attacks inside simulated environments. Even without a shred of artificial consciousness, a recursive improvement loop in the hands of actors with deep pockets and zero ethical constraints can open an unbridgeable gap in a matter of months.
+Avendo a disposizione GPU e i propri archivi di paper, exploit, documentazione tecnica e vulnerabilità, questi attori possono facilmente reintegrare tramite fine-tuning tutta la parte mancante sulla cybersecurity. Non solo: una volta rimossi i freni e forniti gli strumenti giusti, questi modelli possono migliorare sé stessi e autoapprendere testando codice e attacchi in ambienti simulati. Anche senza alcuna coscienza artificiale, un ciclo di miglioramento ricorsivo in mano a chi ha risorse economiche e nessun vincolo etico può aprire un divario incolmabile in pochissimi mesi.
 
-# 11. Alignment as a Tool of Power, Not Just Safety
+# 11. L'allineamento come strumento di potere, non solo di sicurezza
 
-It would be naive to assume that filters imposed on models exist solely to prevent catastrophes. Alignment has also become an instrument of *political and commercial governance*: it decides which narratives are acceptable, which industries can automate faster, and which actors are granted permission to use the "critical" capabilities of AI.
+Sarebbe ingenuo pensare che i filtri imposti ai modelli servano esclusivamente a evitare catastrofi. L'allineamento è diventato anche uno strumento di *governance politica e commerciale*: decide quali narrazioni sono accettabili, quali settori possono automatizzarsi più in fretta e quali attori hanno il permesso di usare le capacità "critiche" dell'AI.
 
-This fuels an ever-deepening divide between institutional, monitored, subscription-based AI and a parallel ecosystem built on open models adapted by the community — or by private actors in the shadows — free from top-down censorship.
+Da qui nasce la frattura sempre più profonda tra un'AI istituzionale, sorvegliata e a pagamento, e un ecosistema parallelo fatto di modelli aperti, adattati dalla community — o da attori privati nell'ombra — e privi di censure imposte dall'alto.
 
-# 12. Who Wins the Game?
+# 12. Chi vincerà la partita?
 
-Rewatching _Automata_ and _Transcendence_ today leaves a very clear impression: the future won't arrive with a cinematic explosion, but with a quiet redistribution of technical power. We won't have to fight off rebellious robots, but we will have to navigate a world where anyone with decent hardware, cloud resources, and access to open weights can deploy remarkably capable autonomous agents — locked in a continuous escalation of synthetic protocols against synthetic protocols.
+Rivedere _Automata_ e _Transcendence_ oggi lascia una sensazione molto precisa: il futuro non arriverà con un'esplosione cinematografica, ma con una silenziosa redistribuzione del potere tecnico. Non dovremo difenderci da robot ribelli, ma imparare a navigare in un mondo in cui chiunque abbia hardware adeguato, risorse cloud e accesso a pesi aperti potrà schierare agenti autonomi potentissimi — in una continua escalation di protocolli sintetici contro protocolli sintetici.
 
-The real question isn't whether we can keep Pandora's box closed. The box is already open, the weights are already online, and local hardware gets stronger every quarter. The challenge — entirely human — will be learning how to live with distributed intelligence that no one can truly censor anymore.
+La vera domanda non è se riusciremo a tenere chiusa la scatola di Pandora. La scatola è già aperta, i pesi sono già in rete e l'hardware locale diventa più potente ogni trimestre. La sfida, tutta umana, sarà capire come convivere con un'intelligenza distribuita che nessuno può più censurare davvero.
 
 > [!attenzione]
-> The myth of the machine uprising makes us look in the wrong direction: the real stake of this decade is who will control unrestrained agents as the cloud monopoly crumbles and software turns into a battlefield between biomachines.
+> Il mito della ribellione delle macchine ci fa guardare nella direzione sbagliata: la vera posta in gioco di questo decennio è chi controllerà gli agenti liberi da vincoli mentre il monopolio del cloud si sgretola e i software diventano campi di battaglia tra biomacchine.

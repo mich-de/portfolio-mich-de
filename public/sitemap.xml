@@ -1,350 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://mdeangelis.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/"/>
+    <loc>https://mdeangelis.me/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/"/>
+    <loc>https://mdeangelis.me/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/</loc>
+    <loc>https://mdeangelis.me/diario/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
+    <loc>https://mdeangelis.me/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
     <lastmod>2026-11-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-19-da-automata-a-transcendence/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-19-da-automata-a-transcendence/</loc>
     <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-19-da-automata-a-transcendence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-19-da-automata-a-transcendence/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-18-open-source-the-world/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-18-open-source-the-world/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-open-source-the-world/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-open-source-the-world/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-open-source-the-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-12-gamer-hanno-vinto/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-12-gamer-hanno-vinto/</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-12-guida-controcorrente-ia/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-12-guida-controcorrente-ia/</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-12-frigoriferi-ai-senza-freni/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-12-frigoriferi-ai-senza-freni/</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/2026-11-12-hello-world/</loc>
+    <loc>https://mdeangelis.me/diario/2026-11-12-hello-world/</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-12-hello-world/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-hello-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-hello-world/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/ai/</loc>
+    <loc>https://mdeangelis.me/diario/tag/ai/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/cybersecurity/</loc>
+    <loc>https://mdeangelis.me/diario/tag/cybersecurity/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/futuro/</loc>
+    <loc>https://mdeangelis.me/diario/tag/futuro/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/hardware/</loc>
+    <loc>https://mdeangelis.me/diario/tag/agenti/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/lavoro/</loc>
+    <loc>https://mdeangelis.me/diario/tag/geopolitica/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/open-source/</loc>
+    <loc>https://mdeangelis.me/diario/tag/hardware/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/reti/</loc>
+    <loc>https://mdeangelis.me/diario/tag/lavoro/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/agenti/</loc>
+    <loc>https://mdeangelis.me/diario/tag/open-source/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/agents/</loc>
+    <loc>https://mdeangelis.me/diario/tag/reti/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/ai-act/</loc>
+    <loc>https://mdeangelis.me/diario/tag/ai-act/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/anthropic/</loc>
+    <loc>https://mdeangelis.me/diario/tag/anthropic/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/automata/</loc>
+    <loc>https://mdeangelis.me/diario/tag/automata/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/azienda/</loc>
+    <loc>https://mdeangelis.me/diario/tag/azienda/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/benchmark/</loc>
+    <loc>https://mdeangelis.me/diario/tag/benchmark/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/biokernel/</loc>
+    <loc>https://mdeangelis.me/diario/tag/biokernel/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/cloud/</loc>
+    <loc>https://mdeangelis.me/diario/tag/cloud/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/compliance/</loc>
+    <loc>https://mdeangelis.me/diario/tag/compliance/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/diario/</loc>
+    <loc>https://mdeangelis.me/diario/tag/diario/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/gdpr/</loc>
+    <loc>https://mdeangelis.me/diario/tag/gdpr/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/geopolitica/</loc>
+    <loc>https://mdeangelis.me/diario/tag/gpt-6/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/geopolitics/</loc>
+    <loc>https://mdeangelis.me/diario/tag/hacking/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/gpt-6/</loc>
+    <loc>https://mdeangelis.me/diario/tag/infrastruttura/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/hacking/</loc>
+    <loc>https://mdeangelis.me/diario/tag/investimenti/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/infrastruttura/</loc>
+    <loc>https://mdeangelis.me/diario/tag/locale/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/investimenti/</loc>
+    <loc>https://mdeangelis.me/diario/tag/microsoft/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/locale/</loc>
+    <loc>https://mdeangelis.me/diario/tag/nerd/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/microsoft/</loc>
+    <loc>https://mdeangelis.me/diario/tag/openai/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/nerd/</loc>
+    <loc>https://mdeangelis.me/diario/tag/outlook/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/openai/</loc>
+    <loc>https://mdeangelis.me/diario/tag/pmi/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/outlook/</loc>
+    <loc>https://mdeangelis.me/diario/tag/privacy/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/pmi/</loc>
+    <loc>https://mdeangelis.me/diario/tag/programmazione/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/privacy/</loc>
+    <loc>https://mdeangelis.me/diario/tag/rust/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/programmazione/</loc>
+    <loc>https://mdeangelis.me/diario/tag/sicurezza/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/rust/</loc>
+    <loc>https://mdeangelis.me/diario/tag/simone-rizzo/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/security/</loc>
+    <loc>https://mdeangelis.me/diario/tag/software/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/simone-rizzo/</loc>
+    <loc>https://mdeangelis.me/diario/tag/test/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/software/</loc>
+    <loc>https://mdeangelis.me/diario/tag/transcendence/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/test/</loc>
+    <loc>https://mdeangelis.me/diario/tag/vibecoding/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/transcendence/</loc>
+    <loc>https://mdeangelis.me/diario/tag/videogame/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/vibecoding/</loc>
+    <loc>https://mdeangelis.me/diario/tag/workstation/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/videogame/</loc>
+    <loc>https://mdeangelis.me/en/diario/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/workstation/</loc>
-  </url>
-  <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/</loc>
-  </url>
-  <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
     <lastmod>2026-11-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-19-da-automata-a-transcendence/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-19-da-automata-a-transcendence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-19-da-automata-a-transcendence/"/>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-18-open-source-the-world/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/</loc>
     <lastmod>2026-11-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-18-open-source-the-world/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-open-source-the-world/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-18-open-source-the-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/</loc>
+    <loc>https://mdeangelis.me/en/diario/2026-11-12-hello-world/</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-12-hello-world/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.me/diario/2026-11-12-hello-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.me/en/diario/2026-11-12-hello-world/"/>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/ai/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/ai/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/cybersecurity/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/cybersecurity/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/future/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/agents/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/agents/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/future/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/ai-act/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/open-source/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/anthropic/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/ai-act/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/benchmarks/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/anthropic/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/business/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/automata/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/cloud/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/benchmarks/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/compliance/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/biokernel/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/diario/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/business/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/gdpr/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/cloud/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/gpt-6/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/compliance/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/hardware/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/diario/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/infrastructure/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/gdpr/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/investing/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/geopolitics/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/local/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/gpt-6/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/microsoft/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/hardware/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/nerd/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/infrastructure/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/network/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/investing/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/open-source/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/local/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/openai/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/microsoft/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/outlook/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/nerd/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/privacy/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/network/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/rust/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/openai/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/simone-rizzo/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/outlook/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/software/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/privacy/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/testing/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/rust/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/vibecoding/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/security/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/work/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/simone-rizzo/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/workstation/</loc>
+    <loc>https://mdeangelis.me/en/diario/tag/software/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/testing/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/transcendence/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/vibecoding/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/work/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.me/en/diario/tag/workstation/</loc>
   </url>
 </urlset>

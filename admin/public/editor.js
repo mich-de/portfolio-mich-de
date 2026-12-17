@@ -23,6 +23,8 @@
     nomi: new Set(),     // file che esistono già nel repository
     attesa: null,        // timer dell'anteprima automatica
     controllo: null,     // timer del controllo "è online?"
+    post: [],            // ultimo elenco dal server (per ricerca e filtri)
+    filtro: "tutti",
   };
 
   let testo = docs.it.el;   // la textarea attiva (la usano barra, media e anteprima)
@@ -68,6 +70,7 @@
     stato.attivo = l;
     testo = docs[l].el;
     for (const k of ["it", "en"]) docs[k].el.closest(".ed-colonna").classList.toggle("ed-attiva-col", k === l);
+    if ($("ant-it")) aggiornaStatoColonne();
   }
 
   function aggiornaBottoni() {
@@ -87,6 +90,39 @@
       ? docs.it.nome.replace(/\.nota$/, "") + (modificato() ? " [modificato]" : "")
       : "nessun file aperto";
     if (testo.disabled) attiva("it");
+    aggiornaStatoColonne();
+  }
+
+  const PAROLE = {
+    it: new Set("il lo la i gli le di che e non per con una uno del della dei delle sono come anche più ma se ci si ne al alla nel nella questo questa".split(" ")),
+    en: new Set("the and of to in is you that it was for on are as with they this have from one but not what all were we when your can there use each which do how their will other about out many then them these some would make like into time has look more write go see no way could people my than first been call who its now find long down day did get come made may".split(" ")),
+  };
+  function linguaSospetta(testoDoc, lingua) {
+    const parole = (testoDoc.toLowerCase().match(/[a-zàèéìòù']+/g) || []);
+    const conta = (l) => parole.filter((w) => PAROLE[l].has(w)).length;
+    const altra = lingua === "it" ? "en" : "it";
+    return conta(altra) >= 12 && conta(altra) > conta(lingua) * 2.5;
+  }
+  function aggiornaStatoColonne() {
+    for (const l of ["it", "en"]) {
+      const d = docs[l];
+      const el = $("stato-" + l);
+      if (!el) continue;
+      if (!aperto() || !inUso(d)) {
+        el.textContent = l === "en" && aperto() ? "· manca: creala qui sotto" : "";
+        el.dataset.tipo = l === "en" && aperto() ? "manca" : "";
+        continue;
+      }
+      const bozza = /^bozza:\s*(si|sì)\s*$/m.test(d.el.value);
+      const parole = (d.el.value.split(/\n---\n/).slice(1).join(" ").match(/\S+/g) || []).length;
+      const sospetta = linguaSospetta(d.el.value, l);
+      el.textContent = "· " + (bozza ? "bozza" : "pubblicato") + " · " + parole + " parole" +
+        (sospetta ? " · ⚠ sembra " + (l === "it" ? "inglese" : "italiano") : "");
+      el.dataset.tipo = sospetta ? "errore" : (bozza ? "bozza" : "ok");
+    }
+    $("ant-it").setAttribute("aria-pressed", String(stato.attivo === "it"));
+    $("ant-en").setAttribute("aria-pressed", String(stato.attivo === "en"));
+    $("ant-en").disabled = !inUso(docs.en);
   }
 
   // ------------------------------------------------------------ elenco
@@ -123,13 +159,8 @@
       return;
     }
     stato.nomi = new Set(dati.post.map((p) => p.nome));
-    const en = new Map(dati.post.filter((p) => p.lingua === "en").map((p) => [p.nome.replace(/\.en\.nota$/, ".nota"), p]));
-    for (const p of dati.post.filter((x) => x.lingua !== "en")) {
-      const t = en.get(p.nome);
-      const lingue = t ? (t.bozza ? " · EN in bozza" : " · EN") : "";
-      ul.append(voce(p.titolo, p.data + (p.ora ? " " + p.ora : "") + " · " + p.tipo + lingue,
-        p.bozza ? "bozza" : "", () => apri(p.nome), p.nome === docs.it.nome));
-    }
+    stato.post = dati.post;
+    disegnaElenco();
     if (!dati.post.length) {
       ul.append(Object.assign(document.createElement("li"), { className: "ed-vuoto", textContent: "nessun post" }));
     }
@@ -137,6 +168,52 @@
     stato.titoli = Object.fromEntries(dati.post.map((p) => [p.nome, p.titolo]));
     $("n-media").textContent = "(" + dati.media.length + ")";
     if ($("d-media").open) disegnaGalleria();
+  }
+
+  function disegnaElenco() {
+    const ul = $("elenco-post");
+    ul.replaceChildren();
+    const en = new Map(stato.post.filter((p) => p.lingua === "en").map((p) => [p.nome.replace(/\.en\.nota$/, ".nota"), p]));
+    const italiani = stato.post.filter((x) => x.lingua !== "en");
+    const senzaEn = italiani.filter((p) => !en.has(p.nome)).length;
+    const bozze = stato.post.filter((p) => p.bozza).length;
+    $("riepilogo-post").textContent = "(" + italiani.length + " IT · " + en.size + " EN" +
+      (senzaEn ? " · " + senzaEn + " senza EN" : "") + (bozze ? " · " + bozze + " bozze" : "") + ")";
+    const q = ($("cerca-post").value || "").toLowerCase();
+    let mostrati = 0;
+    for (const p of italiani) {
+      const t = en.get(p.nome);
+      if (stato.filtro === "senza-en" && t) continue;
+      if (stato.filtro === "completi" && (!t || p.bozza || t.bozza)) continue;
+      if (stato.filtro === "bozze" && !p.bozza && !(t && t.bozza)) continue;
+      if (q && !(p.titolo + " " + (t ? t.titolo : "") + " " + p.nome).toLowerCase().includes(q)) continue;
+      mostrati++;
+      const badge = "IT " + (p.bozza ? "bozza" : "✓") + " · EN " + (!t ? "manca" : t.bozza ? "bozza" : "✓");
+      ul.append(voce(p.titolo, p.data + (p.ora ? " " + p.ora : "") + " · " + p.tipo,
+        badge, () => apri(p.nome), p.nome === docs.it.nome));
+    }
+    if (!mostrati && stato.post.length) {
+      ul.append(Object.assign(document.createElement("li"),
+        { className: "ed-vuoto", textContent: "nessun post con questo filtro" }));
+    }
+  }
+
+  $("cerca-post").addEventListener("input", disegnaElenco);
+  for (const b of document.querySelectorAll(".ed-filtri button")) {
+    b.addEventListener("click", () => {
+      stato.filtro = b.dataset.filtro;
+      for (const x of document.querySelectorAll(".ed-filtri button")) {
+        x.setAttribute("aria-pressed", String(x === b));
+      }
+      disegnaElenco();
+    });
+  }
+  for (const l of ["it", "en"]) {
+    $("ant-" + l).addEventListener("click", () => {
+      if (!inUso(docs[l])) return;
+      mostraColonna(l, true); mostraColonna("vista", true);
+      attiva(l); aggiornaStatoColonne(); anteprima();
+    });
   }
 
   // ------------------------------------------------------------ apri, nuovo
@@ -363,6 +440,15 @@
     const el = docs[l].el;
     el.addEventListener("focus", () => {
       if (stato.attivo !== l) { attiva(l); anteprima(); }
+    });
+    el.addEventListener("scroll", () => {
+      if (!$("sync-scroll").checked || stato.scorrendo) return;
+      const altro = docs[l === "it" ? "en" : "it"].el;
+      const max = el.scrollHeight - el.clientHeight;
+      if (max <= 0) return;
+      stato.scorrendo = true;
+      altro.scrollTop = (el.scrollTop / max) * (altro.scrollHeight - altro.clientHeight);
+      requestAnimationFrame(() => { stato.scorrendo = false; });
     });
     el.addEventListener("input", () => {
       aggiornaBottoni();

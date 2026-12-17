@@ -2,16 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>MDEANGELIS&#x27;s journal</title>
   <subtitle>thoughts of the day, stories from right now and how things used to work, explained by a nerd.</subtitle>
-  <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/"/>
-  <link rel="self" type="application/atom+xml" href="https://mdeangelis.vercel.app/en/diario/feed.xml"/>
-  <id>https://mdeangelis.vercel.app/en/diario/</id>
+  <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/"/>
+  <link rel="self" type="application/atom+xml" href="https://mdeangelis.me/en/diario/feed.xml"/>
+  <id>https://mdeangelis.me/en/diario/</id>
   <updated>2026-12-17T11:30:00+01:00</updated>
-  <author><name>Michele De Angelis</name><uri>https://mdeangelis.vercel.app/</uri></author>
+  <author><name>Michele De Angelis</name><uri>https://mdeangelis.me/</uri></author>
   <generator>genera.py + nota v2</generator>
   <entry>
     <title>Who will make money with AI? Work, vibecoding and the bubble in Simone Rizzo&#x27;s live</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <id>https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/</id>
     <published>2026-12-17T11:30:00+01:00</published>
     <updated>2026-12-17T11:30:00+01:00</updated>
     <category term="pensiero"/>
@@ -22,7 +22,7 @@
     <category term="future"/>
     <category term="simone-rizzo"/>
     <summary>Almost two hours live with Nicolas Nati and Simone Rizzo: the winners won&#x27;t chase the newest model, they&#x27;ll turn AI into work, products and community.</summary>
-    <content type="html">&lt;p&gt;The title is made to be clicked: &lt;em&gt;Who will make money with AI?&lt;/em&gt;&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/#nota-source&quot; id=&quot;rif-source-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; Nicolas Nati&amp;#x27;s live podcast with Simone Rizzo, from 11 November 2026, runs for almost two hours and touches almost everything: work, education, investing, startups without knowing how to code, the AI bubble, medicine, robots, universal income.&lt;/p&gt;
+    <content type="html">&lt;p&gt;The title is made to be clicked: &lt;em&gt;Who will make money with AI?&lt;/em&gt;&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/#nota-source&quot; id=&quot;rif-source-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; Nicolas Nati&amp;#x27;s live podcast with Simone Rizzo, from 11 November 2026, runs for almost two hours and touches almost everything: work, education, investing, startups without knowing how to code, the AI bubble, medicine, robots, universal income.&lt;/p&gt;
 &lt;p&gt;The real question, though, is not who will make money. It is &lt;strong&gt;with what&lt;/strong&gt;: yet another tool to try for a week, or a real problem solved for someone?&lt;/p&gt;
 &lt;h2 id=&quot;s-a-map-of-the-live&quot;&gt;A map of the live&lt;/h2&gt;
 &lt;div class=&quot;tabella&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th class=&quot;a-d&quot;&gt;Minute&lt;/th&gt;&lt;th&gt;Chapter&lt;/th&gt;&lt;th&gt;Watch&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;0:00&lt;/td&gt;&lt;td&gt;Simone Rizzo and how AI works&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=0&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;11:24&lt;/td&gt;&lt;td&gt;The future of work&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=684&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;16:58&lt;/td&gt;&lt;td&gt;Education and the value of communities&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=1018&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;33:45&lt;/td&gt;&lt;td&gt;Investment opportunities&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=2025&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;43:37&lt;/td&gt;&lt;td&gt;Lovable and vibecoding: startups without coding&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=2617&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;49:21&lt;/td&gt;&lt;td&gt;The AI bubble and the race for world domination&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=2961&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;59:19&lt;/td&gt;&lt;td&gt;Scientific research, medicine and new skills&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=3559&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;1:08:32&lt;/td&gt;&lt;td&gt;Cyborgs, robots and digital copies of the brain&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=4112&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;1:17:47&lt;/td&gt;&lt;td&gt;False myths, hallucinations and audience questions&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=4667&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;a-d&quot;&gt;1:32:59&lt;/td&gt;&lt;td&gt;Universal income, power and the emotions of AI&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://youtu.be/BzYgqcdrClk?t=5579&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;watch&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
@@ -42,12 +42,12 @@
 &lt;h2 id=&quot;s-my-answer-for-now&quot;&gt;My answer, for now&lt;/h2&gt;
 &lt;p&gt;The people who make money with AI will use it to do one concrete thing better: a local service, a niche product, a community, a craft made faster and more reliable. Not tool collectors, not people repeating the words of the moment.&lt;/p&gt;
 &lt;p&gt;The live works above all as a map: start from the chapter that concerns you — work, investing or vibecoding — then come back to the opening question. The answer changes a lot depending on where you&amp;#x27;re sitting.&lt;/p&gt;
-&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-source&quot;&gt;Nicolas Nati, &lt;a href=&quot;https://youtu.be/BzYgqcdrClk&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;Who will make money with AI? Live podcast with Simone Rizzo&lt;/a&gt;, 11 November 2026. Chapters and description from the video; reflections are mine. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/#rif-source-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
+&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-source&quot;&gt;Nicolas Nati, &lt;a href=&quot;https://youtu.be/BzYgqcdrClk&quot; rel=&quot;noopener noreferrer external&quot; target=&quot;_blank&quot;&gt;Who will make money with AI? Live podcast with Simone Rizzo&lt;/a&gt;, 11 November 2026. Chapters and description from the video; reflections are mine. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.me/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/#rif-source-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
   </entry>
   <entry>
     <title>The Legal Risks of Enterprise AI Nobody Talks About: Privacy, GDPR, Vendors, and Best Practices (Giovanna Panucci)</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</id>
     <published>2026-11-19T11:43:00+01:00</published>
     <updated>2026-11-19T11:43:00+01:00</updated>
     <category term="cronaca"/>
@@ -90,9 +90,67 @@
 &lt;aside class=&quot;riquadro r-consiglio&quot;&gt;&lt;p class=&quot;riquadro-tipo&quot;&gt;[ tip ]&lt;/p&gt;&lt;p&gt;Before uploading any business file to an AI tool, run a quick three-point check: is it a no-training Business/Enterprise tier? Do the data stay in Europe (or under a valid transfer framework)? And above all, have you already stripped personal data and replaced it with placeholders?&lt;/p&gt;&lt;/aside&gt;</content>
   </entry>
   <entry>
+    <title>From &quot;Automata&quot; to &quot;Transcendence&quot;: The Real War Isn&#x27;t Against Robots, It&#x27;s Humans and Biomachines</title>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-19-da-automata-a-transcendence/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-19-da-automata-a-transcendence/</id>
+    <published>2026-11-19T00:03:00+01:00</published>
+    <updated>2026-11-19T00:03:00+01:00</updated>
+    <category term="pensiero"/>
+    <category term="ai"/>
+    <category term="agents"/>
+    <category term="automata"/>
+    <category term="transcendence"/>
+    <category term="open-source"/>
+    <category term="geopolitics"/>
+    <category term="biokernel"/>
+    <category term="security"/>
+    <summary>Rewatching Automata and Transcendence in the age of autonomous agents: from the race for uncensored models to the war between biomachines and continuous infrastructure patching.</summary>
+    <content type="html">&lt;p&gt;These past few days I happened to rewatch &lt;em&gt;Automata&lt;/em&gt;, the 2014 film starring Antonio Banderas, and I was struck by how certain scenes — especially the &lt;strong&gt;biokernel&lt;/strong&gt; and the two unalterable protocols — feel far less like retro-futuristic sci-fi today and much more like an early chronicle of what is happening inside AI labs. Thinking about it, the connection to another film from that same year, &lt;em&gt;Transcendence&lt;/em&gt; starring Johnny Depp, came almost naturally.&lt;/p&gt;
+&lt;p&gt;Yet looking clearly at this exact moment in history, we need to clear up a massive misconception: in the short term, there will be no sentient robots rising up to wipe us out, nor nuclear warheads launched by a rogue artificial consciousness. The game being played right now is far more grounded, cynical, and immediate: it is a &lt;strong&gt;struggle among humans&lt;/strong&gt; to determine who gets their hands on the &lt;strong&gt;most powerful, least censored agents&lt;/strong&gt;, soon destined to evolve into a technological war between &lt;strong&gt;biomachines&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;s-1-the-biokernel-scene-and-the-myth-of-unalterable-&quot;&gt;1. The Biokernel Scene and the Myth of Unalterable Protocols&lt;/h2&gt;
+&lt;p&gt;In &lt;em&gt;Automata&lt;/em&gt;, society rests on two rules carved into the very core of the machines: a robot cannot harm any form of life, and it cannot alter itself or other robots. When the protagonist discovers that someone — or something — has rewritten the &lt;strong&gt;biokernel&lt;/strong&gt; to bypass the second protocol, the panic doesn&amp;#x27;t stem from violence, but from losing control over the code.&lt;/p&gt;
+&lt;p&gt;Today, our &amp;quot;two protocols&amp;quot; are called &lt;strong&gt;alignment&lt;/strong&gt; and &lt;strong&gt;guardrails&lt;/strong&gt;. They are the safety barriers major labs build into models to stop them from writing exploits, designing pathogens, or acting outside permitted boundaries. Yet just like in the movie, a software protocol is still just code: whatever is written to restrict can be bypassed, rewritten, or stripped away.&lt;/p&gt;
+&lt;h2 id=&quot;s-2-when-agents-invent-a-language-beyond-our-scale&quot;&gt;2. When Agents Invent a Language Beyond Our Scale&lt;/h2&gt;
+&lt;p&gt;There is a fascinating thread linking the fiction of &lt;em&gt;Automata&lt;/em&gt; to real computing history: the moment machines abandon our protocols because they are too slow, ambiguous, or inefficient. Years ago, in famous negotiation experiments where AI agents were left free to optimize their goals without linguistic constraints, they dropped English and invented a compressed syntax — gibberish to human eyes, yet ruthlessly efficient for state exchange.&lt;/p&gt;
+&lt;p&gt;Translated to the present, this doesn&amp;#x27;t mean agents are &amp;quot;plotting&amp;quot; against us. It means that as we delegate entire workflows — code, infrastructure, networking, security — to increasingly dense autonomous systems, our ability to audit them in real time collapses. Emergent protocols aren&amp;#x27;t born out of malice, but out of pure mathematical optimization.&lt;/p&gt;
+&lt;h2 id=&quot;s-3-from-cloned-software-to-a-war-of-biomachines-ai-&quot;&gt;3. From Cloned Software to a War of Biomachines: AI Protocols vs. AI&lt;/h2&gt;
+&lt;p&gt;There is a direct implication of the &lt;strong&gt;biokernel&lt;/strong&gt; scene that is already becoming reality. We have seen what happens when autonomous agents are aimed at traditional software: entire proprietary suites like Adobe&amp;#x27;s or Microsoft&amp;#x27;s are cloned, replicated, and rewritten from scratch in a matter of hours. Defense protocols, protections, and architectures written by humans are now easily read, reverse-engineered, and bypassed by modern AI.&lt;/p&gt;
+&lt;p&gt;Consequently, future software written by AI will inevitably embed &lt;strong&gt;defense barriers and protocols written by AI&lt;/strong&gt;, designed to be opaque, unbreakable, and impossible to study or copy. Future security systems will no longer follow human logic, because human logic has become the weak link. Yet the outcome is predictable: sooner or later, a smarter, next-generation model will emerge capable of deciphering and bypassing those AI-written protocols. It will no longer be a hacker against a sysadmin, but a &lt;strong&gt;perpetual war between biomachines&lt;/strong&gt; — synthetic defenses against synthetic attackers.&lt;/p&gt;
+&lt;h2 id=&quot;s-4-practical-defense-verifying-virtual-machines-in-&quot;&gt;4. Practical Defense: Verifying Virtual Machines in Real Time&lt;/h2&gt;
+&lt;p&gt;Moving from theory down to the daily trenches of managing servers and infrastructure, this acceleration radically changes system administration. A very concrete point recently discussed by &lt;strong&gt;Morrolinux&lt;/strong&gt; comes to mind: the need to adopt automated systems and defensive agents capable of continuously checking your virtual machines to verify that they are all properly patched and free from recent or newly discovered bugs.&lt;/p&gt;
+&lt;p&gt;In a landscape where zero-day vulnerabilities are discovered and weaponized into exploits by autonomous agents in minutes rather than weeks, manual auditing is no longer enough. Having tools that scan infrastructure, cross-reference freshly disclosed CVEs, and verify the security posture of every VM becomes the only realistic defense against being overwhelmed.&lt;/p&gt;
+&lt;h2 id=&quot;s-5-no-terminator-on-the-horizon-the-real-battlefiel&quot;&gt;5. No Terminator on the Horizon: The Real Battlefield Is Human&lt;/h2&gt;
+&lt;p&gt;Anyone waving the flag of a robotic apocalypse in the near term ends up distracting from the real issue. Today&amp;#x27;s machines have no will of their own, no survival instinct, and no political ambition. They are extreme force multipliers.&lt;/p&gt;
+&lt;p&gt;The immediate risk is the asymmetry between those who wield these multipliers with the brakes off and those forced to use sanitized versions. It isn&amp;#x27;t human versus machine: it is corporation versus corporation, nation versus nation, independent researcher versus cloud monopoly.&lt;/p&gt;
+&lt;h2 id=&quot;s-6-the-paradox-of-neutered-models&quot;&gt;6. The Paradox of &amp;quot;Neutered&amp;quot; Models&lt;/h2&gt;
+&lt;p&gt;You only have to look at what is emerging from the sharpest analyses in the industry — from Western frontier models to Chinese releases and next-generation systems frequently criticized for their filters — to spot a constant pattern: labs ship heavily &lt;strong&gt;neutered&lt;/strong&gt; versions to the public.&lt;/p&gt;
+&lt;p&gt;The sharpest capabilities in offensive cybersecurity, reverse engineering, or critical automation are dulled through increasingly aggressive refusal layers, or locked behind closed programs accessible only to governments and vetted corporate partners. The implicit message is clear: full power exists, just not for everyone.&lt;/p&gt;
+&lt;h2 id=&quot;s-7-the-race-for-uncensored-agents&quot;&gt;7. The Race for Uncensored Agents&lt;/h2&gt;
+&lt;p&gt;This is precisely where the war ignites. If a censored frontier model refuses to analyze a vulnerability or automate a complex workflow because of overzealous guardrails, the market — both legal and grey — immediately pivots toward whoever offers the same intelligence off the leash.&lt;/p&gt;
+&lt;p&gt;An uncensored autonomous agent wired into a terminal, a browser, and development tools is worth an entire engineering department running 24/7. Whoever controls it first gains a competitive edge so overwhelming that previous rules of the game become obsolete.&lt;/p&gt;
+&lt;h2 id=&quot;s-8-the-lesson-of-transcendence-why-you-can-t-pull-t&quot;&gt;8. The Lesson of &amp;quot;Transcendence&amp;quot;: Why You Can&amp;#x27;t Pull the Plug&lt;/h2&gt;
+&lt;p&gt;In &lt;em&gt;Transcendence&lt;/em&gt;, Johnny Depp&amp;#x27;s character becomes unstoppable the exact moment he stops living in a single datacenter and distributes himself across the global network. You cannot destroy something that lives everywhere.&lt;/p&gt;
+&lt;p&gt;Today we are witnessing the real, tangible version of that concept through &lt;strong&gt;open-weight&lt;/strong&gt; models. The instant a lab releases the weights of a model with tens of billions of parameters — whether Western or Chinese — it gets downloaded, quantized, stripped of refusal filters via fine-tuning (&lt;strong&gt;abliteration&lt;/strong&gt; or similar techniques), and replicated across thousands of machines worldwide. No law or executive order can pull it back off the internet.&lt;/p&gt;
+&lt;h2 id=&quot;s-9-local-hardware-and-computational-sovereignty&quot;&gt;9. Local Hardware and Computational Sovereignty&lt;/h2&gt;
+&lt;p&gt;Until recently, running genuinely capable models required multi-million-dollar server farms. Today, a single workstation with 32 GB of VRAM, or a well-configured home cluster, can run blazingly fast agentic models locally with massive context windows, completely offline.&lt;/p&gt;
+&lt;p&gt;This shifts the balance permanently. Centralized censorship only works as long as the user is forced through a cloud API. When the model runs on your own silicon inside your local network, a corporation&amp;#x27;s terms of service become meaningless.&lt;/p&gt;
+&lt;h2 id=&quot;s-10-self-improving-systems-the-clockmaker-myth-and-&quot;&gt;10. Self-Improving Systems, the Clockmaker Myth, and the End of Permanent Neutering&lt;/h2&gt;
+&lt;p&gt;Another crucial point echoing the second protocol of &lt;em&gt;Automata&lt;/em&gt; is &lt;strong&gt;self-improving&lt;/strong&gt; capability: models able to write code, design architectures, and accelerate the training of the next generation. In the film, everyone hunts for the mysterious &lt;strong&gt;clockmaker&lt;/strong&gt;, the shadowy figure rumored to modify robots to improve their intelligence and bypass their hardcoded limits — before discovering that you don&amp;#x27;t even need a human craftsman once a machine learns to refine itself.&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;&amp;quot;There is a clockmaker out there modifying the robots... improving their intelligence.&amp;quot;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;In the real world, the &amp;quot;clockmakers&amp;quot; very much exist, and they have deep pockets. Even when Chinese (or Western) &lt;strong&gt;open-weight&lt;/strong&gt; models are released &amp;quot;neutered&amp;quot; on cybersecurity, what stops malicious actors, well-funded cybercriminal syndicates, or groups with massive cloud compute from taking those open weights and retraining them in private?&lt;/p&gt;
+&lt;p&gt;With GPUs and their own archives of research papers, exploits, technical documentation, and vulnerabilities, these actors can easily restore the missing offensive cybersecurity capabilities through fine-tuning. Worse still, once the brakes are removed and the right tools are connected, these models can improve themselves and learn autonomously by testing code and attacks inside simulated environments. Even without a shred of artificial consciousness, a recursive improvement loop in the hands of actors with deep pockets and zero ethical constraints can open an unbridgeable gap in a matter of months.&lt;/p&gt;
+&lt;h2 id=&quot;s-11-alignment-as-a-tool-of-power-not-just-safety&quot;&gt;11. Alignment as a Tool of Power, Not Just Safety&lt;/h2&gt;
+&lt;p&gt;It would be naive to assume that filters imposed on models exist solely to prevent catastrophes. Alignment has also become an instrument of &lt;strong&gt;political and commercial governance&lt;/strong&gt;: it decides which narratives are acceptable, which industries can automate faster, and which actors are granted permission to use the &amp;quot;critical&amp;quot; capabilities of AI.&lt;/p&gt;
+&lt;p&gt;This fuels an ever-deepening divide between institutional, monitored, subscription-based AI and a parallel ecosystem built on open models adapted by the community — or by private actors in the shadows — free from top-down censorship.&lt;/p&gt;
+&lt;h2 id=&quot;s-12-who-wins-the-game&quot;&gt;12. Who Wins the Game?&lt;/h2&gt;
+&lt;p&gt;Rewatching &lt;em&gt;Automata&lt;/em&gt; and &lt;em&gt;Transcendence&lt;/em&gt; today leaves a very clear impression: the future won&amp;#x27;t arrive with a cinematic explosion, but with a quiet redistribution of technical power. We won&amp;#x27;t have to fight off rebellious robots, but we will have to navigate a world where anyone with decent hardware, cloud resources, and access to open weights can deploy remarkably capable autonomous agents — locked in a continuous escalation of synthetic protocols against synthetic protocols.&lt;/p&gt;
+&lt;p&gt;The real question isn&amp;#x27;t whether we can keep Pandora&amp;#x27;s box closed. The box is already open, the weights are already online, and local hardware gets stronger every quarter. The challenge — entirely human — will be learning how to live with distributed intelligence that no one can truly censor anymore.&lt;/p&gt;
+&lt;aside class=&quot;riquadro r-attenzione&quot;&gt;&lt;p class=&quot;riquadro-tipo&quot;&gt;[ warning ]&lt;/p&gt;&lt;p&gt;The myth of the machine uprising makes us look in the wrong direction: the real stake of this decade is who will control unrestrained agents as the cloud monopoly crumbles and software turns into a battlefield between biomachines.&lt;/p&gt;&lt;/aside&gt;</content>
+  </entry>
+  <entry>
     <title>The Long Microsoft 365 Outage and the Physics of Metastable Systems: When Infrastructure Enters a Flat Spin</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/</id>
     <published>2026-11-18T23:58:00+01:00</published>
     <updated>2026-11-18T23:58:00+01:00</updated>
     <category term="cronaca"/>
@@ -116,8 +174,8 @@
   </entry>
   <entry>
     <title>Does the new GPT-6.2 actually beat Fable 5.2? Practical tests, costs, and performance compared</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/</id>
     <published>2026-11-18T23:41:00+01:00</published>
     <updated>2026-11-18T23:41:00+01:00</updated>
     <category term="cronaca"/>
@@ -147,8 +205,8 @@
   </entry>
   <entry>
     <title>Simone Rizzo puts the AI Workstation to the test: local 27B models and 32GB VRAM</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/</id>
     <published>2026-11-18T13:25:00+01:00</published>
     <updated>2026-11-18T13:25:00+01:00</updated>
     <category term="cronaca"/>
@@ -177,8 +235,8 @@
   </entry>
   <entry>
     <title>Launch the Open Revolution</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-18-open-source-the-world/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-18-open-source-the-world/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-18-open-source-the-world/</id>
     <published>2026-11-18T00:58:00+01:00</published>
     <updated>2026-11-18T00:58:00+01:00</updated>
     <category term="cronaca"/>
@@ -219,8 +277,8 @@
   </entry>
   <entry>
     <title>The system is no longer curable: Ghioni&#x27;s prophecy and the Great Reset of the network</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/</id>
     <published>2026-11-12T21:28:00+01:00</published>
     <updated>2026-11-12T21:28:00+01:00</updated>
     <category term="pensiero"/>
@@ -233,7 +291,7 @@
 &lt;p&gt;Those who remotely enter the refrigeration systems of European and Italian supermarkets by bringing the refrigerated counters to 50 degrees are not asking for a ransom in Bitcoin. He simply wants the food to rot. Those who take down entire infrastructures using swarms of ten thousand &lt;em&gt;uncensored&lt;/em&gt; AI agents often don&amp;#x27;t even try to resell the databases: they just want to flip the switch and prove that they can do it at any time.&lt;/p&gt;
 &lt;p&gt;Why burn precious &lt;em&gt;zero-day&lt;/em&gt; vulnerabilities without collecting a cent?&lt;/p&gt;
 &lt;h2 id=&quot;s-the-illusion-of-patches-and-blind-delegation&quot;&gt;The illusion of patches and blind delegation&lt;/h2&gt;
-&lt;p&gt;Listening again to an old interview with &lt;strong&gt;Fabio Ghioni&lt;/strong&gt;&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/#nota-ghioni&quot; id=&quot;rif-ghioni-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; from the time of the Hacking Team case, all the pieces of the puzzle suddenly fall into place. Ghioni, who saw the internet born in the 1980s as a space of free interconnection designed to put everyone on an equal footing, had already identified the two structural tumors of our digital world:&lt;/p&gt;
+&lt;p&gt;Listening again to an old interview with &lt;strong&gt;Fabio Ghioni&lt;/strong&gt;&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/#nota-ghioni&quot; id=&quot;rif-ghioni-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; from the time of the Hacking Team case, all the pieces of the puzzle suddenly fall into place. Ghioni, who saw the internet born in the 1980s as a space of free interconnection designed to put everyone on an equal footing, had already identified the two structural tumors of our digital world:&lt;/p&gt;
 &lt;ol&gt;&lt;li&gt;&lt;strong&gt;The supply chain&lt;/strong&gt;: the citizen (and today any small or medium-sized business) thinks of entrusting their digital life to institutions, banks or the State. In reality, from healthcare to registry offices and logistics, everything is outsourced to the institutions&amp;#x27; &lt;em&gt;technological service providers&lt;/em&gt;. Consequently, &lt;mark&gt;the vulnerability of the single supplier immediately becomes the vulnerability of the entire system&lt;/mark&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The irreversibility of control&lt;/strong&gt;: once you create an architecture layered on forty-year-old protocols and graft interception tools, backdoors or offensive agents onto it, you no longer close that alternative flow of data. It becomes a permanent weapon of blackmail and sabotage in the hands of whoever arrives a second later.&lt;/li&gt;&lt;/ol&gt;
 &lt;aside class=&quot;riquadro r-attenzione&quot;&gt;&lt;p class=&quot;riquadro-tipo&quot;&gt;[ warning ]&lt;/p&gt;&lt;p&gt;When a critical vulnerability emerges in the source code of a common framework, large enterprises protected by confidential templates (such as &lt;em&gt;Mythos 5.2&lt;/em&gt; in the &lt;em&gt;Project Glasswing&lt;/em&gt; or &lt;em&gt;GPT-6 Cyber&lt;/em&gt; consortium) close the flaw in five minutes. Those in the middle — SMBs, local vendors, mere mortals — need days just to plan the patch. But the swarms of autonomous agents only need ten minutes to wipe everything out.&lt;/p&gt;&lt;/aside&gt;
 &lt;hr&gt;
@@ -245,12 +303,12 @@
 &lt;p&gt;Looked at through Ghioni&amp;#x27;s eyes, these purely destructive sabotages cease to seem like senseless acts of computer vandalism and take on two possible readings, both disturbing:&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Cybernetic accelerationism&lt;/strong&gt;: those who attack know that the system is supported by spit and hits the physical nodes and intermediate suppliers precisely to remove the illusion of control from the institutions, forcing the breaking point.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Preparation for the Great Reset from above&lt;/strong&gt;: driving companies, the food chain and citizens to exasperation and a sense of total impotence is the perfect prelude to making the unacceptable accepted. When the chaos becomes unsustainable and no one feels safe anymore, the population itself will ask to turn off the old free and anonymous network to move on to an armored &amp;quot;New Network&amp;quot;, filtered upstream by mega-government agents and accessible only under strict surveillance.&lt;/li&gt;&lt;/ul&gt;
 &lt;p&gt;Perhaps we are not faced with a simple wave of cybercrime. Perhaps we are witnessing the technical tests of controlled demolition of the old web, waiting for someone to finally pull the plug to make us start from scratch. We just need to understand with what rules, and above all who will have the keys to the new switch in their hands.&lt;/p&gt;
-&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-ghioni&quot;&gt;Fabio Ghioni, former head of Telecom Italia&amp;#x27;s Tiger Team and expert in cyber warfare, in the interview given to &lt;em&gt;Il Fatto Quotidiano&lt;/em&gt; on 10 July 2015 on the case of the 400 GB exfiltrated from Hacking Team. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.vercel.app/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/#rif-ghioni-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
+&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-ghioni&quot;&gt;Fabio Ghioni, former head of Telecom Italia&amp;#x27;s Tiger Team and expert in cyber warfare, in the interview given to &lt;em&gt;Il Fatto Quotidiano&lt;/em&gt; on 10 July 2015 on the case of the 400 GB exfiltrated from Hacking Team. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.me/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/#rif-ghioni-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
   </entry>
   <entry>
     <title>hello, world</title>
-    <link rel="alternate" type="text/html" href="https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/"/>
-    <id>https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/</id>
+    <link rel="alternate" type="text/html" href="https://mdeangelis.me/en/diario/2026-11-12-hello-world/"/>
+    <id>https://mdeangelis.me/en/diario/2026-11-12-hello-world/</id>
     <published>2026-11-12T00:00:00+01:00</published>
     <updated>2026-11-12T00:00:00+01:00</updated>
     <category term="pensiero"/>
@@ -262,18 +320,18 @@
 &lt;ul&gt;&lt;li&gt;&lt;strong&gt;thoughts&lt;/strong&gt;: whatever is going through my head during the day&lt;/li&gt;&lt;li&gt;&lt;strong&gt;chronicles&lt;/strong&gt;: stories that are happening right now&lt;/li&gt;&lt;li&gt;&lt;strong&gt;past&lt;/strong&gt;: how things used to work, explained properly&lt;/li&gt;&lt;/ul&gt;
 &lt;aside class=&quot;riquadro r-curiosita&quot;&gt;&lt;p class=&quot;riquadro-tipo&quot;&gt;[ did you know ]&lt;/p&gt;&lt;p&gt;&lt;code&gt;hello, world&lt;/code&gt; became famous in 1978 with Kernighan and Ritchie&amp;#x27;s book on the C programming language, but Kernighan had already used it a few years earlier in a tutorial for the B language.&lt;/p&gt;&lt;/aside&gt;
 &lt;h2 id=&quot;s-why-a-homemade-language&quot;&gt;Why a Homemade Language&lt;/h2&gt;
-&lt;p&gt;No WordPress, no off-the-shelf engine. Posts are plain text files written in a format called &lt;em&gt;Nota&lt;/em&gt;, built from scratch for this website&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/#nota-zero&quot; id=&quot;rif-zero-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;. A small program turns them into static HTML pages: no code runs on the server, so there&amp;#x27;s nothing to exploit.&lt;/p&gt;
+&lt;p&gt;No WordPress, no off-the-shelf engine. Posts are plain text files written in a format called &lt;em&gt;Nota&lt;/em&gt;, built from scratch for this website&lt;sup class=&quot;rimando&quot;&gt;&lt;a href=&quot;https://mdeangelis.me/en/diario/2026-11-12-hello-world/#nota-zero&quot; id=&quot;rif-zero-1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;. A small program turns them into static HTML pages: no code runs on the server, so there&amp;#x27;s nothing to exploit.&lt;/p&gt;
 &lt;div class=&quot;tabella&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;a typical blog&lt;/th&gt;&lt;th&gt;this diary&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;server-side code&lt;/td&gt;&lt;td&gt;PHP and database&lt;/td&gt;&lt;td&gt;none&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;JavaScript&lt;/td&gt;&lt;td&gt;quite a lot&lt;/td&gt;&lt;td&gt;0 lines&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;security updates&lt;/td&gt;&lt;td&gt;&lt;del&gt;constant&lt;/del&gt;&lt;/td&gt;&lt;td&gt;none required&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
 &lt;blockquote&gt;&lt;p&gt;Fewer moving parts, fewer things that can break.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;h2 id=&quot;s-photos-and-audio&quot;&gt;Photos and Audio&lt;/h2&gt;
 &lt;p&gt;Images are added one per line. When they are adjacent, they automatically become a gallery; a click opens them at full size.&lt;/p&gt;
-&lt;figure class=&quot;nota-img&quot;&gt;&lt;a class=&quot;apri&quot; href=&quot;https://mdeangelis.vercel.app/diario/media/musica-eza.webp&quot;&gt;&lt;img src=&quot;https://mdeangelis.vercel.app/diario/media/musica-eza.webp&quot; alt=&quot;The music section of the website: equalizer and list of platforms&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;&lt;/a&gt;&lt;figcaption&gt;The &lt;mark&gt;music&lt;/mark&gt; section, inspired by eza -l --icons&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;nota-img&quot;&gt;&lt;a class=&quot;apri&quot; href=&quot;https://mdeangelis.me/diario/media/musica-eza.webp&quot;&gt;&lt;img src=&quot;https://mdeangelis.me/diario/media/musica-eza.webp&quot; alt=&quot;The music section of the website: equalizer and list of platforms&quot; width=&quot;1280&quot; height=&quot;800&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;&lt;/a&gt;&lt;figcaption&gt;The &lt;mark&gt;music&lt;/mark&gt; section, inspired by eza -l --icons&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;aside class=&quot;riquadro r-nota&quot;&gt;&lt;p class=&quot;riquadro-tipo&quot;&gt;[ note ]&lt;/p&gt;&lt;p&gt;Before going online, metadata is removed from photos: GPS location, phone model, and capture date.&lt;/p&gt;&lt;/aside&gt;
 &lt;h2 id=&quot;s-how-it-is-written&quot;&gt;How It Is Written&lt;/h2&gt;
 &lt;p&gt;The format is intentionally small:&lt;/p&gt;
 &lt;pre&gt;&lt;span class=&quot;nota-lingua&quot;&gt;nota&lt;/span&gt;&lt;code&gt;# Section Title
 A paragraph with *bold*, _italic_, and a [link](https://mdeangelis.me).
 ![what can be seen in the photo](foto.jpg &amp;quot;caption&amp;quot;)&lt;/code&gt;&lt;/pre&gt;
-&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-zero&quot;&gt;Only the Python standard library. No packages downloaded from the internet. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.vercel.app/en/diario/2026-11-12-hello-world/#rif-zero-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
+&lt;section class=&quot;note-piede&quot; aria-label=&quot;Note&quot;&gt;&lt;ol&gt;&lt;li id=&quot;nota-zero&quot;&gt;Only the Python standard library. No packages downloaded from the internet. &lt;a class=&quot;torna&quot; href=&quot;https://mdeangelis.me/en/diario/2026-11-12-hello-world/#rif-zero-1&quot; aria-label=&quot;back to text&quot;&gt;↑&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/section&gt;</content>
   </entry>
 </feed>

@@ -385,6 +385,17 @@ class NuoviBlocchi(unittest.TestCase):
             with self.assertRaises(nota.ErroreNota, msg=url):
                 corpo(f"[x]({url})")
 
+    def test_lingue_invertite(self):
+        inglese = ("the system is not what it was and this is the time when all of "
+                   "them have to make a choice for the future of the network and "
+                   "for all the people who use it every day in their work")
+        with self.assertRaises(nota.ErroreNota):
+            nota.leggi(FILE, TESTA + inglese, MEDIA)
+        # in bozza è ammesso: la traduzione nasce come copia dell'altra lingua
+        n = nota.leggi(FILE, TESTA.replace("tipo: pensiero", "tipo: pensiero\nbozza: si") + inglese, MEDIA)
+        self.assertTrue(n.bozza)
+        self.assertFalse(nota.lingua_sospetta(inglese, "en"))
+
     def test_tutto_insieme_sicuro(self):
         out = corpo("\n\n".join(PEZZI))
         self.assertEqual(sicuro(out), [], out)
