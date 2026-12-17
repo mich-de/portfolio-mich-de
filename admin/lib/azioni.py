@@ -220,7 +220,7 @@ def salva(nome: str, testo: str, sha, email: str) -> tuple:
                               messaggio, sha)
     base = "/en/diario/" if n.lingua == "en" else "/diario/"
     return 200, {"ok": True, "sha": nuovo_sha, "bozza": n.bozza,
-                 "indirizzo": SITO + base + n.slug + "/"}
+                 "indirizzo": SITO + base + (n.slug_url or n.slug) + "/"}
 
 
 def carica(nome: str, dati_b64: str) -> tuple:

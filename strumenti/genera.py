@@ -778,7 +778,7 @@ def istante(n) -> str:
 
 def indirizzo(n) -> str:
     """/diario/<slug>/ per i post italiani, /en/diario/<slug>/ per le traduzioni."""
-    return DIA[n.lingua]["base"] + n.slug + "/"
+    return DIA[n.lingua]["base"] + (n.slug_url or n.slug) + "/"
 
 
 def html_post(n) -> str:
@@ -788,7 +788,8 @@ def html_post(n) -> str:
     out = n.html
     for altro, _ in n.collegamenti:
         if altro in TRADUZIONI:
-            out = out.replace(f'href="/diario/{altro}/', f'href="/en/diario/{altro}/')
+            out = out.replace(f'href="/diario/{altro}/',
+                              f'href="/en/diario/{TRADUZIONI[altro].slug_url or altro}/')
     return out
 
 
@@ -1284,11 +1285,11 @@ def sitemap(note: list, inglesi: list = ()) -> str:
         return f"  <url>\n    <loc>{SITE}{loc}</loc>{mod}{alt}\n  </url>"
     note = [n for n in note if not n.bozza]
     inglesi = [n for n in inglesi if not n.bozza]
-    tradotti = {n.slug for n in inglesi}
+    tradotti = {n.slug: n for n in inglesi}
     case = {"it": "/", "en": "/en/"}
     url = [voce("/", case), voce("/en/", case), voce("/diario/")]
     for n in note:
-        alt = {"it": indirizzo(n), "en": "/en/diario/" + n.slug + "/"} if n.slug in tradotti else None
+        alt = {"it": indirizzo(n), "en": indirizzo(tradotti[n.slug])} if n.slug in tradotti else None
         url.append(voce(indirizzo(n), alt, n.data.isoformat()))
     url += [voce(f"/diario/tag/{x}/") for x, _ in conta_tag(note)]
     if inglesi:
@@ -1318,7 +1319,7 @@ def genera_diario(cartella: Path, note: list, lingua: str, altre: dict) -> None:
     for i, n in enumerate(note):
         piu_nuovo = note[i - 1] if i > 0 else None
         piu_vecchio = note[i + 1] if i + 1 < len(note) else None
-        scrivi(cartella / n.slug / "index.html",
+        scrivi(cartella / (n.slug_url or n.slug) / "index.html",
                pagina_post(n, piu_nuovo, piu_vecchio, note, altre.get(n.slug)))
     scrivi(cartella / "tag" / "index.html", pagina_tag_indice(note, lingua))
     for x, _ in conta_tag(note):

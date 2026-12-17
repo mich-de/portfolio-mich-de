@@ -13,23 +13,104 @@
           "key": "Content-Security-Policy",
           "value": "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "no-referrer" },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
         {
           "key": "Permissions-Policy",
           "value": "accelerometer=(), autoplay=(), camera=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), screen-wake-lock=(), usb=(), xr-spatial-tracking=(), browsing-topics=()"
         },
-        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
-        { "key": "Cross-Origin-Resource-Policy", "value": "same-origin" },
-        { "key": "Cross-Origin-Embedder-Policy", "value": "require-corp" },
-        { "key": "X-Permitted-Cross-Domain-Policies", "value": "none" }
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Cross-Origin-Embedder-Policy",
+          "value": "require-corp"
+        },
+        {
+          "key": "X-Permitted-Cross-Domain-Policies",
+          "value": "none"
+        }
       ]
     },
     {
       "source": "/(img|fonts|diario/media)/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/en/diario/2026-11-12-frigoriferi-ai-senza-freni/",
+      "destination": "/en/diario/2026-11-12-fridges-at-50-degrees-ai-without-brakes/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-12-gamer-hanno-vinto/",
+      "destination": "/en/diario/2026-11-12-have-gamers-won-switch-2-ps5-ai-agents/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-12-guida-controcorrente-ia/",
+      "destination": "/en/diario/2026-11-12-against-the-grain-guide-to-the-ai-era/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-12-il-sistema-non-e-piu-curabile/",
+      "destination": "/en/diario/2026-11-12-the-system-is-no-longer-curable/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-18-il-lungo-outage-di-microsoft-365/",
+      "destination": "/en/diario/2026-11-18-the-long-microsoft-365-outage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-18-nuovo-gpt-6-2-astra-batte-veramente-fable-5-2/",
+      "destination": "/en/diario/2026-11-18-does-gpt-6-2-beat-fable-5-2/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-18-simone-rizzo-mette-a-prova-l-ai-workstation-modell/",
+      "destination": "/en/diario/2026-11-18-simone-rizzo-tests-the-ai-workstation/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-19-da-automata-a-transcendence/",
+      "destination": "/en/diario/2026-11-19-from-automata-to-transcendence/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/",
+      "destination": "/en/diario/2026-11-19-legal-risks-of-enterprise-ai-privacy-gdpr/",
+      "permanent": true
+    },
+    {
+      "source": "/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/",
+      "destination": "/en/diario/2026-12-17-who-will-make-money-with-ai/",
+      "permanent": true
     }
   ]
 }

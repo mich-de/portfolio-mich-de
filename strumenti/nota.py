@@ -29,7 +29,7 @@ from dataclasses import dataclass
 VERSIONE = 2
 
 TIPI = ("pensiero", "cronaca", "passato")
-CHIAVI = ("titolo", "data", "ora", "tipo", "tag", "sommario", "copertina", "bozza")
+CHIAVI = ("titolo", "data", "ora", "tipo", "tag", "sommario", "copertina", "bozza", "slug")
 OBBLIGATORIE = ("titolo", "data", "tipo")
 
 MAX_FILE = 200_000          # byte
@@ -127,6 +127,7 @@ class Nota:
     collegamenti: tuple = ()     # (slug di un altro post, riga)
     ora: str = ""                # HH:MM, ora italiana; ordina i post dello stesso giorno
     lingua: str = "it"           # "en" per le traduzioni (file .en.nota)
+    slug_url: str = ""           # indirizzo pubblico; vuoto = slug del nome file
 
     @property
     def hash(self) -> str:
@@ -775,6 +776,15 @@ def leggi(nome_file: str, contenuto: str, media=None, numeri_riga: bool = False)
             raise ErroreNota(nome_file, n, "bozza: scrivi si oppure no")
         bozza = valore != "no"
 
+    slug_url = slug
+    if "slug" in campi:
+        valore, n = campi["slug"]
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*", valore) or len(valore) > 80:
+            raise ErroreNota(nome_file, n, "slug: usa AAAA-MM-GG-parole-in-minuscolo-con-trattini")
+        if valore[:10] != m.group(1):
+            raise ErroreNota(nome_file, n, "slug: la data deve coincidere con quella del nome file")
+        slug_url = valore
+
     copertina = ""
     if "copertina" in campi:
         copertina, n = campi["copertina"]
@@ -800,4 +810,4 @@ def leggi(nome_file: str, contenuto: str, media=None, numeri_riga: bool = False)
     return Nota(file=nome_file, slug=slug, titolo=titolo, data=data,
                 tipo=tipo, tag=tag, sommario=sommario, bozza=bozza, html=html_corpo,
                 parole=parole, copertina=copertina, media=tuple(ctx.usati),
-                collegamenti=tuple(ctx.collegamenti), ora=ora, lingua=lingua)
+                collegamenti=tuple(ctx.collegamenti), ora=ora, lingua=lingua, slug_url=slug_url)

@@ -168,6 +168,11 @@ class Traduzioni(unittest.TestCase):
                      genera.pagina_tag_indice([en], "en")):
             self.assertNotRegex(html, r"(?i)<script|\sstyle=|\son[a-z]+=")
 
+    def test_slug_inglese(self):
+        en = nota.leggi("2026-11-12-ciao.en.nota",
+                        "titolo: Hi\nslug: 2026-11-12-hello-there\ndata: 2026-11-12\ntipo: pensiero\n---\nhello")
+        self.assertEqual(genera.indirizzo(en), "/en/diario/2026-11-12-hello-there/")
+
     def test_regole(self):
         bozza_it = nota.leggi("2026-11-12-ciao.nota", "titolo: C\ndata: 2026-11-12\ntipo: pensiero\nbozza: si\n---\nx")
         orfana = nota.leggi("2026-11-13-sola.en.nota", "titolo: S\ndata: 2026-11-13\ntipo: pensiero\n---\nx")
