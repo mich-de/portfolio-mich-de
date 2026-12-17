@@ -14,6 +14,12 @@
     <loc>https://mdeangelis.vercel.app/diario/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
     <lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/"/>
@@ -84,6 +90,9 @@
     <loc>https://mdeangelis.vercel.app/diario/tag/hardware/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/diario/tag/lavoro/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/diario/tag/open-source/</loc>
   </url>
   <url>
@@ -141,7 +150,7 @@
     <loc>https://mdeangelis.vercel.app/diario/tag/infrastruttura/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/diario/tag/lavoro/</loc>
+    <loc>https://mdeangelis.vercel.app/diario/tag/investimenti/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/diario/tag/locale/</loc>
@@ -174,6 +183,9 @@
     <loc>https://mdeangelis.vercel.app/diario/tag/security/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/diario/tag/simone-rizzo/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/diario/tag/software/</loc>
   </url>
   <url>
@@ -183,6 +195,9 @@
     <loc>https://mdeangelis.vercel.app/diario/tag/transcendence/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/diario/tag/vibecoding/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/diario/tag/videogame/</loc>
   </url>
   <url>
@@ -190,6 +205,12 @@
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mdeangelis.vercel.app/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mdeangelis.vercel.app/en/diario/2026-12-17-chi-fara-soldi-con-l-ai/"/>
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/2026-11-19-i-rischi-legali-dell-ai-in-azienda-privacy-gdpr-ve/</loc>
@@ -240,6 +261,9 @@
     <loc>https://mdeangelis.vercel.app/en/diario/tag/cybersecurity/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/tag/future/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/agents/</loc>
   </url>
   <url>
@@ -264,9 +288,6 @@
     <loc>https://mdeangelis.vercel.app/en/diario/tag/diario/</loc>
   </url>
   <url>
-    <loc>https://mdeangelis.vercel.app/en/diario/tag/future/</loc>
-  </url>
-  <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/gdpr/</loc>
   </url>
   <url>
@@ -277,6 +298,9 @@
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/infrastructure/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/tag/investing/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/local/</loc>
@@ -306,10 +330,19 @@
     <loc>https://mdeangelis.vercel.app/en/diario/tag/rust/</loc>
   </url>
   <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/tag/simone-rizzo/</loc>
+  </url>
+  <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/software/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/testing/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/tag/vibecoding/</loc>
+  </url>
+  <url>
+    <loc>https://mdeangelis.vercel.app/en/diario/tag/work/</loc>
   </url>
   <url>
     <loc>https://mdeangelis.vercel.app/en/diario/tag/workstation/</loc>
