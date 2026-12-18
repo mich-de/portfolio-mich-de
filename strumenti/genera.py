@@ -122,6 +122,7 @@ TESTI = {
         "eza_perm": "Permessi", "eza_size": "Dim", "eza_user": "Utente",
         "eza_data": "Modificato", "eza_nome": "Nome",
         "crediti": "Icone: Font Awesome Free (CC BY 4.0).",
+        "caffe": "Offrimi un caffè su Revolut",
         "azioni_link": {"ascolta": "ascolta", "segui": "segui"},
         "footer": "Sito statico: nessun cookie, nessun tracciamento.",
         "nuova_scheda": "(si apre in una nuova scheda)",
@@ -213,6 +214,7 @@ TESTI = {
         "eza_perm": "Permissions", "eza_size": "Size", "eza_user": "User",
         "eza_data": "Date Modified", "eza_nome": "Name",
         "crediti": "Icons: Font Awesome Free (CC BY 4.0).",
+        "caffe": "Buy me a coffee on Revolut",
         "azioni_link": {"ascolta": "listen", "segui": "follow"},
         "footer": "Static site: no cookies, no tracking.",
         "nuova_scheda": "(opens in a new tab)",
@@ -522,6 +524,7 @@ def pagina(t: dict, note=()) -> str:
     </p>
     <p class="stato-note">© 2026 Michele De Angelis. {e(t["footer"])}
       <a href="https://fontawesome.com/license/free" {ESTERNO}>{e(t["crediti"])}<span class="visivamente-nascosto"> {e(t["nuova_scheda"])}</span></a>
+      <a href="https://revolut.me/micdeangelis" {ESTERNO}>{e(t["caffe"])}<span class="visivamente-nascosto"> {e(t["nuova_scheda"])}</span></a>
       <a href="{altro_href}" hreflang="{altro_lang}" lang="{altro_lang}">{e(altro_nome)}</a></p>
   </footer>
 </body>
@@ -883,6 +886,7 @@ def piede_diario(file: str, lingua: str = "it") -> str:
     </p>
     <p class="stato-note">© 2026 Michele De Angelis. {e(t["footer"])}
       <a href="{D["base"]}feed.xml">{e(D["feed_link"])}</a>
+      <a href="https://revolut.me/micdeangelis" {ESTERNO}>{e(t["caffe"])}<span class="visivamente-nascosto"> {e(t["nuova_scheda"])}</span></a>
       <a href="{D["casa"]}">home</a></p>
   </footer>"""
 
